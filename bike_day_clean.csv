@@ -1,0 +1,732 @@
+Date,Year,Month No,Month,Season,Weekday No,Weekday,Day Type,Weather,Temp C,Humidity %,Wind Speed,Casual,Registered,Total Rentals,Predicted Rentals
+2011-01-01,2011,1,Jan,Winter,6,Sat,Weekend,Mist/Cloudy,8.2,81.0,10.7,331,654,985,1720
+2011-01-02,2011,1,Jan,Winter,0,Sun,Weekend,Mist/Cloudy,9.1,70.0,16.7,131,670,801,1602
+2011-01-03,2011,1,Jan,Winter,1,Mon,Working day,Clear,1.2,44.0,16.6,120,1229,1349,1506
+2011-01-04,2011,1,Jan,Winter,2,Tue,Working day,Clear,1.4,59.0,10.7,108,1454,1562,1510
+2011-01-05,2011,1,Jan,Winter,3,Wed,Working day,Clear,2.7,44.0,12.5,82,1518,1600,1691
+2011-01-06,2011,1,Jan,Winter,4,Thu,Working day,Clear,1.6,52.0,6.0,88,1518,1606,1860
+2011-01-07,2011,1,Jan,Winter,5,Fri,Working day,Mist/Cloudy,1.2,50.0,11.3,148,1362,1510,1619
+2011-01-08,2011,1,Jan,Winter,6,Sat,Weekend,Mist/Cloudy,-0.2,54.0,17.9,68,891,959,1359
+2011-01-09,2011,1,Jan,Winter,0,Sun,Weekend,Clear,-1.5,43.0,24.3,54,768,822,776
+2011-01-10,2011,1,Jan,Winter,1,Mon,Working day,Clear,-0.9,48.0,15.0,41,1280,1321,1511
+2011-01-11,2011,1,Jan,Winter,2,Tue,Working day,Mist/Cloudy,-0.1,69.0,8.2,43,1220,1263,1260
+2011-01-12,2011,1,Jan,Winter,3,Wed,Working day,Clear,0.1,60.0,20.4,25,1137,1162,1531
+2011-01-13,2011,1,Jan,Winter,4,Thu,Working day,Clear,-0.2,47.0,20.2,38,1368,1406,1539
+2011-01-14,2011,1,Jan,Winter,5,Fri,Working day,Clear,-0.4,54.0,8.5,54,1367,1421,1741
+2011-01-15,2011,1,Jan,Winter,6,Sat,Weekend,Mist/Cloudy,3.0,50.0,10.6,222,1026,1248,1240
+2011-01-16,2011,1,Jan,Winter,0,Sun,Weekend,Clear,2.9,48.0,12.6,251,953,1204,1392
+2011-01-17,2011,1,Jan,Winter,1,Mon,Holiday,Mist/Cloudy,0.3,54.0,13.0,117,883,1000,785
+2011-01-18,2011,1,Jan,Winter,2,Tue,Working day,Mist/Cloudy,2.2,86.0,9.8,9,674,683,1312
+2011-01-19,2011,1,Jan,Winter,3,Wed,Working day,Mist/Cloudy,5.7,74.0,14.0,78,1572,1650,1498
+2011-01-20,2011,1,Jan,Winter,4,Thu,Working day,Mist/Cloudy,4.3,54.0,13.1,83,1844,1927,1930
+2011-01-21,2011,1,Jan,Winter,5,Fri,Working day,Clear,0.3,46.0,23.7,75,1468,1543,1662
+2011-01-22,2011,1,Jan,Winter,6,Sat,Weekend,Clear,-5.2,40.0,11.5,93,888,981,1375
+2011-01-23,2011,1,Jan,Winter,0,Sun,Weekend,Clear,-3.5,44.0,16.5,150,836,986,1397
+2011-01-24,2011,1,Jan,Winter,1,Mon,Working day,Clear,-3.4,49.0,10.6,86,1330,1416,1508
+2011-01-25,2011,1,Jan,Winter,2,Tue,Working day,Mist/Cloudy,2.5,62.0,8.7,186,1799,1985,1441
+2011-01-26,2011,1,Jan,Winter,3,Wed,Working day,Light rain/snow,2.2,86.0,19.7,34,472,506,985
+2011-01-27,2011,1,Jan,Winter,4,Thu,Working day,Clear,1.2,69.0,7.6,15,416,431,1500
+2011-01-28,2011,1,Jan,Winter,5,Fri,Working day,Mist/Cloudy,1.6,79.0,8.3,38,1129,1167,1231
+2011-01-29,2011,1,Jan,Winter,6,Sat,Weekend,Clear,1.2,65.0,9.7,123,975,1098,1246
+2011-01-30,2011,1,Jan,Winter,0,Sun,Weekend,Clear,2.2,72.0,5.0,140,956,1096,1273
+2011-01-31,2011,1,Jan,Winter,1,Mon,Working day,Mist/Cloudy,0.5,60.0,12.5,42,1459,1501,1451
+2011-02-01,2011,2,Feb,Winter,2,Tue,Working day,Mist/Cloudy,1.0,83.0,3.6,47,1313,1360,1347
+2011-02-02,2011,2,Feb,Winter,3,Wed,Working day,Mist/Cloudy,4.2,78.0,17.7,72,1454,1526,1290
+2011-02-03,2011,2,Feb,Winter,4,Thu,Working day,Clear,0.8,44.0,18.6,61,1489,1550,1473
+2011-02-04,2011,2,Feb,Winter,5,Fri,Working day,Mist/Cloudy,1.9,59.0,8.6,88,1620,1708,1704
+2011-02-05,2011,2,Feb,Winter,6,Sat,Weekend,Mist/Cloudy,3.0,93.0,10.8,100,905,1005,738
+2011-02-06,2011,2,Feb,Winter,0,Sun,Weekend,Clear,5.4,57.0,9.5,354,1269,1623,1839
+2011-02-07,2011,2,Feb,Winter,1,Mon,Working day,Clear,4.8,74.0,3.0,120,1592,1712,2082
+2011-02-08,2011,2,Feb,Winter,2,Tue,Working day,Clear,2.4,54.0,24.3,64,1466,1530,1006
+2011-02-09,2011,2,Feb,Winter,3,Wed,Working day,Mist/Cloudy,-1.7,49.0,12.7,53,1552,1605,1472
+2011-02-10,2011,2,Feb,Winter,4,Thu,Working day,Clear,-1.2,44.0,14.9,47,1491,1538,1645
+2011-02-11,2011,2,Feb,Winter,5,Fri,Working day,Clear,0.9,51.0,7.3,149,1597,1746,1570
+2011-02-12,2011,2,Feb,Winter,6,Sat,Weekend,Clear,2.5,54.0,13.6,288,1184,1472,1437
+2011-02-13,2011,2,Feb,Winter,0,Sun,Weekend,Clear,6.9,46.0,17.5,397,1192,1589,1987
+2011-02-14,2011,2,Feb,Winter,1,Mon,Working day,Clear,11.5,38.0,28.0,208,1705,1913,2055
+2011-02-15,2011,2,Feb,Winter,2,Tue,Working day,Clear,4.5,31.0,19.5,140,1675,1815,1960
+2011-02-16,2011,2,Feb,Winter,3,Wed,Working day,Clear,7.0,42.0,16.9,218,1897,2115,2185
+2011-02-17,2011,2,Feb,Winter,4,Thu,Working day,Clear,12.5,50.0,15.4,259,2216,2475,3413
+2011-02-18,2011,2,Feb,Winter,5,Fri,Working day,Clear,16.5,52.0,17.7,579,2348,2927,4485
+2011-02-19,2011,2,Feb,Winter,6,Sat,Weekend,Clear,10.8,19.0,34.0,532,1103,1635,1574
+2011-02-20,2011,2,Feb,Winter,0,Sun,Weekend,Clear,5.4,41.0,15.0,639,1173,1812,1875
+2011-02-21,2011,2,Feb,Winter,1,Mon,Holiday,Mist/Cloudy,6.3,60.0,20.6,195,912,1107,1032
+2011-02-22,2011,2,Feb,Winter,2,Tue,Working day,Clear,0.6,58.0,13.1,74,1376,1450,1570
+2011-02-23,2011,2,Feb,Winter,3,Wed,Working day,Clear,2.4,42.0,6.3,139,1778,1917,1701
+2011-02-24,2011,2,Feb,Winter,4,Thu,Working day,Mist/Cloudy,5.9,70.0,16.8,100,1707,1807,1441
+2011-02-25,2011,2,Feb,Winter,5,Fri,Working day,Mist/Cloudy,9.1,71.0,23.2,120,1341,1461,1554
+2011-02-26,2011,2,Feb,Winter,6,Sat,Weekend,Clear,5.3,54.0,12.5,424,1545,1969,1970
+2011-02-27,2011,2,Feb,Winter,0,Sun,Weekend,Clear,8.1,68.0,8.4,694,1708,2402,1868
+2011-02-28,2011,2,Feb,Winter,1,Mon,Working day,Mist/Cloudy,11.1,88.0,19.4,81,1365,1446,1706
+2011-03-01,2011,3,Mar,Winter,2,Tue,Working day,Clear,4.5,54.0,14.5,137,1714,1851,2012
+2011-03-02,2011,3,Mar,Winter,3,Wed,Working day,Clear,7.7,45.0,20.6,231,1903,2134,2379
+2011-03-03,2011,3,Mar,Winter,4,Thu,Working day,Clear,1.3,32.0,15.1,123,1562,1685,1682
+2011-03-04,2011,3,Mar,Winter,5,Fri,Working day,Mist/Cloudy,4.3,61.0,13.6,214,1730,1944,1999
+2011-03-05,2011,3,Mar,Winter,6,Sat,Weekend,Mist/Cloudy,10.1,79.0,16.9,640,1437,2077,2162
+2011-03-06,2011,3,Mar,Winter,0,Sun,Weekend,Mist/Cloudy,9.7,95.0,23.0,114,491,605,962
+2011-03-07,2011,3,Mar,Winter,1,Mon,Working day,Clear,4.3,55.0,22.9,244,1628,1872,1698
+2011-03-08,2011,3,Mar,Winter,2,Tue,Working day,Clear,5.7,42.0,8.1,316,1817,2133,2356
+2011-03-09,2011,3,Mar,Winter,3,Wed,Working day,Mist/Cloudy,5.9,78.0,14.8,191,1700,1891,1472
+2011-03-10,2011,3,Mar,Winter,4,Thu,Working day,Light rain/snow,10.3,63.0,17.5,46,577,623,1870
+2011-03-11,2011,3,Mar,Winter,5,Fri,Working day,Mist/Cloudy,6.9,65.0,15.6,247,1730,1977,1991
+2011-03-12,2011,3,Mar,Winter,6,Sat,Weekend,Clear,7.5,59.0,14.8,724,1408,2132,2336
+2011-03-13,2011,3,Mar,Winter,0,Sun,Weekend,Clear,10.1,53.0,18.1,982,1435,2417,2213
+2011-03-14,2011,3,Mar,Winter,1,Mon,Working day,Clear,7.3,50.0,9.2,359,1687,2046,2499
+2011-03-15,2011,3,Mar,Winter,2,Tue,Working day,Mist/Cloudy,6.9,66.0,12.3,289,1767,2056,1873
+2011-03-16,2011,3,Mar,Winter,3,Wed,Working day,Mist/Cloudy,9.2,78.0,13.6,321,1871,2192,1535
+2011-03-17,2011,3,Mar,Winter,4,Thu,Working day,Clear,11.5,60.0,14.0,424,2320,2744,2418
+2011-03-18,2011,3,Mar,Winter,5,Fri,Working day,Clear,17.4,53.0,15.5,884,2355,3239,4697
+2011-03-19,2011,3,Mar,Winter,6,Sat,Weekend,Clear,14.2,38.0,24.7,1424,1693,3117,3856
+2011-03-20,2011,3,Mar,Winter,0,Sun,Weekend,Clear,7.6,47.0,13.9,1047,1424,2471,2187
+2011-03-21,2011,3,Mar,Spring,1,Mon,Working day,Mist/Cloudy,12.2,74.0,19.3,401,1676,2077,2674
+2011-03-22,2011,3,Mar,Spring,2,Tue,Working day,Clear,12.8,62.0,15.1,460,2243,2703,3552
+2011-03-23,2011,3,Mar,Spring,3,Wed,Working day,Mist/Cloudy,8.3,84.0,15.7,203,1918,2121,1843
+2011-03-24,2011,3,Mar,Spring,4,Thu,Working day,Mist/Cloudy,5.4,81.0,16.3,166,1699,1865,1607
+2011-03-25,2011,3,Mar,Spring,5,Fri,Working day,Clear,4.4,50.0,15.5,300,1910,2210,2350
+2011-03-26,2011,3,Mar,Spring,6,Sat,Weekend,Clear,4.5,39.0,14.0,981,1515,2496,1980
+2011-03-27,2011,3,Mar,Spring,0,Sun,Weekend,Mist/Cloudy,3.9,49.0,12.3,472,1221,1693,1381
+2011-03-28,2011,3,Mar,Spring,1,Mon,Working day,Clear,4.4,30.0,14.2,222,1806,2028,2023
+2011-03-29,2011,3,Mar,Spring,2,Tue,Working day,Clear,6.2,31.0,15.2,317,2108,2425,2302
+2011-03-30,2011,3,Mar,Spring,3,Wed,Working day,Mist/Cloudy,6.1,65.0,11.6,168,1368,1536,2171
+2011-03-31,2011,3,Mar,Spring,4,Thu,Working day,Light rain/snow,4.6,92.0,14.6,179,1506,1685,903
+2011-04-01,2011,4,Apr,Spring,5,Fri,Working day,Mist/Cloudy,6.1,69.0,17.3,307,1920,2227,1698
+2011-04-02,2011,4,Apr,Spring,6,Sat,Weekend,Mist/Cloudy,6.8,65.0,13.2,898,1354,2252,1916
+2011-04-03,2011,4,Apr,Spring,0,Sun,Weekend,Clear,9.8,48.0,12.2,1651,1598,3249,2606
+2011-04-04,2011,4,Apr,Spring,1,Mon,Working day,Clear,18.9,43.0,25.8,734,2381,3115,3521
+2011-04-05,2011,4,Apr,Spring,2,Tue,Working day,Mist/Cloudy,11.5,64.0,26.0,167,1628,1795,2123
+2011-04-06,2011,4,Apr,Spring,3,Wed,Working day,Clear,10.4,47.0,17.6,413,2395,2808,2637
+2011-04-07,2011,4,Apr,Spring,4,Thu,Working day,Clear,12.6,60.0,10.9,571,2570,3141,3122
+2011-04-08,2011,4,Apr,Spring,5,Fri,Working day,Mist/Cloudy,7.8,84.0,15.2,172,1299,1471,1788
+2011-04-09,2011,4,Apr,Spring,6,Sat,Weekend,Mist/Cloudy,8.1,88.0,8.9,879,1576,2455,2072
+2011-04-10,2011,4,Apr,Spring,0,Sun,Weekend,Mist/Cloudy,12.1,86.0,9.8,1188,1707,2895,2304
+2011-04-11,2011,4,Apr,Spring,1,Mon,Working day,Mist/Cloudy,20.0,72.0,21.7,855,2493,3348,3776
+2011-04-12,2011,4,Apr,Spring,2,Tue,Working day,Mist/Cloudy,15.6,74.0,18.4,257,1777,2034,3864
+2011-04-13,2011,4,Apr,Spring,3,Wed,Working day,Mist/Cloudy,11.4,82.0,16.8,209,1953,2162,2060
+2011-04-14,2011,4,Apr,Spring,4,Thu,Working day,Clear,14.0,54.0,7.4,529,2738,3267,3966
+2011-04-15,2011,4,Apr,Spring,5,Fri,Holiday,Clear,13.0,67.0,15.2,642,2484,3126,2971
+2011-04-16,2011,4,Apr,Spring,6,Sat,Weekend,Light rain/snow,12.2,89.0,22.8,121,674,795,1386
+2011-04-17,2011,4,Apr,Spring,0,Sun,Weekend,Clear,13.5,48.0,20.3,1558,2186,3744,3555
+2011-04-18,2011,4,Apr,Spring,1,Mon,Working day,Clear,16.1,54.0,11.0,669,2760,3429,4432
+2011-04-19,2011,4,Apr,Spring,2,Tue,Working day,Mist/Cloudy,15.8,67.0,10.6,409,2795,3204,4041
+2011-04-20,2011,4,Apr,Spring,3,Wed,Working day,Clear,20.0,61.0,16.2,613,3331,3944,4560
+2011-04-21,2011,4,Apr,Spring,4,Thu,Working day,Clear,13.6,41.0,21.8,745,3444,4189,3638
+2011-04-22,2011,4,Apr,Spring,5,Fri,Working day,Mist/Cloudy,7.8,73.0,14.7,177,1506,1683,1918
+2011-04-23,2011,4,Apr,Spring,6,Sat,Weekend,Mist/Cloudy,13.6,89.0,15.5,1462,2574,4036,2914
+2011-04-24,2011,4,Apr,Spring,0,Sun,Weekend,Mist/Cloudy,19.3,81.0,12.9,1710,2481,4191,3609
+2011-04-25,2011,4,Apr,Spring,1,Mon,Working day,Clear,20.5,78.0,12.4,773,3300,4073,4345
+2011-04-26,2011,4,Apr,Spring,2,Tue,Working day,Clear,21.7,73.0,21.9,678,3722,4400,3858
+2011-04-27,2011,4,Apr,Spring,3,Wed,Working day,Mist/Cloudy,21.1,84.0,20.9,547,3325,3872,3769
+2011-04-28,2011,4,Apr,Spring,4,Thu,Working day,Mist/Cloudy,21.0,70.0,21.5,569,3489,4058,4212
+2011-04-29,2011,4,Apr,Spring,5,Fri,Working day,Clear,16.0,46.0,16.1,878,3717,4595,4647
+2011-04-30,2011,4,Apr,Spring,6,Sat,Weekend,Clear,14.2,50.0,15.8,1965,3347,5312,4020
+2011-05-01,2011,5,May,Spring,0,Sun,Weekend,Mist/Cloudy,13.2,76.0,7.1,1138,2213,3351,3489
+2011-05-02,2011,5,May,Spring,1,Mon,Working day,Mist/Cloudy,17.8,73.0,12.3,847,3554,4401,3869
+2011-05-03,2011,5,May,Spring,2,Tue,Working day,Mist/Cloudy,21.0,70.0,23.0,603,3848,4451,3698
+2011-05-04,2011,5,May,Spring,3,Wed,Working day,Mist/Cloudy,11.5,74.0,22.0,255,2378,2633,1776
+2011-05-05,2011,5,May,Spring,4,Thu,Working day,Clear,13.6,44.0,19.8,614,3819,4433,3857
+2011-05-06,2011,5,May,Spring,5,Fri,Working day,Clear,14.5,59.0,15.3,894,3714,4608,4239
+2011-05-07,2011,5,May,Spring,6,Sat,Weekend,Clear,16.4,54.0,10.8,1612,3102,4714,5023
+2011-05-08,2011,5,May,Spring,0,Sun,Weekend,Clear,16.8,63.0,5.0,1401,2932,4333,4806
+2011-05-09,2011,5,May,Spring,1,Mon,Working day,Clear,17.0,59.0,11.8,664,3698,4362,4211
+2011-05-10,2011,5,May,Spring,2,Tue,Working day,Clear,17.0,49.0,7.7,694,4109,4803,4866
+2011-05-11,2011,5,May,Spring,3,Wed,Working day,Clear,17.5,63.0,8.1,550,3632,4182,4774
+2011-05-12,2011,5,May,Spring,4,Thu,Working day,Clear,17.1,75.0,12.7,695,4169,4864,4415
+2011-05-13,2011,5,May,Spring,5,Fri,Working day,Mist/Cloudy,16.1,86.0,12.0,692,3413,4105,3626
+2011-05-14,2011,5,May,Spring,6,Sat,Weekend,Mist/Cloudy,16.5,92.0,9.0,902,2507,3409,4342
+2011-05-15,2011,5,May,Spring,0,Sun,Weekend,Mist/Cloudy,18.4,87.0,10.2,1582,2971,4553,3777
+2011-05-16,2011,5,May,Spring,1,Mon,Working day,Clear,19.1,79.0,8.5,773,3185,3958,4373
+2011-05-17,2011,5,May,Spring,2,Tue,Working day,Mist/Cloudy,18.4,84.0,18.6,678,3445,4123,3618
+2011-05-18,2011,5,May,Spring,3,Wed,Working day,Mist/Cloudy,17.8,87.0,13.5,536,3319,3855,3716
+2011-05-19,2011,5,May,Spring,4,Thu,Working day,Mist/Cloudy,16.9,83.0,7.3,735,3840,4575,4512
+2011-05-20,2011,5,May,Spring,5,Fri,Working day,Clear,17.2,72.0,8.4,909,4008,4917,4594
+2011-05-21,2011,5,May,Spring,6,Sat,Weekend,Clear,20.3,63.0,8.1,2258,3547,5805,5284
+2011-05-22,2011,5,May,Spring,0,Sun,Weekend,Clear,20.4,75.0,9.9,1576,3084,4660,4601
+2011-05-23,2011,5,May,Spring,1,Mon,Working day,Mist/Cloudy,21.7,81.0,15.7,836,3438,4274,3463
+2011-05-24,2011,5,May,Spring,2,Tue,Working day,Mist/Cloudy,23.0,74.0,13.9,659,3833,4492,4078
+2011-05-25,2011,5,May,Spring,3,Wed,Working day,Clear,23.1,70.0,10.3,740,4238,4978,4631
+2011-05-26,2011,5,May,Spring,4,Thu,Working day,Clear,25.3,68.0,13.4,758,3919,4677,4676
+2011-05-27,2011,5,May,Spring,5,Fri,Working day,Clear,24.0,65.0,16.1,871,3808,4679,4676
+2011-05-28,2011,5,May,Spring,6,Sat,Weekend,Clear,22.8,73.0,15.4,2001,2757,4758,4762
+2011-05-29,2011,5,May,Spring,0,Sun,Weekend,Clear,23.4,82.0,14.3,2355,2433,4788,4060
+2011-05-30,2011,5,May,Spring,1,Mon,Holiday,Clear,26.5,68.0,8.8,1549,2549,4098,4426
+2011-05-31,2011,5,May,Spring,2,Tue,Working day,Clear,28.4,64.0,7.5,673,3309,3982,4629
+2011-06-01,2011,6,Jun,Spring,3,Wed,Working day,Mist/Cloudy,27.9,68.0,13.9,513,3461,3974,4211
+2011-06-02,2011,6,Jun,Spring,4,Thu,Working day,Clear,25.6,30.0,19.6,736,4232,4968,5004
+2011-06-03,2011,6,Jun,Spring,5,Fri,Working day,Clear,21.1,35.0,17.0,898,4414,5312,5082
+2011-06-04,2011,6,Jun,Spring,6,Sat,Weekend,Clear,21.8,46.0,8.3,1869,3473,5342,5545
+2011-06-05,2011,6,Jun,Spring,0,Sun,Weekend,Mist/Cloudy,22.5,65.0,9.3,1685,3221,4906,4512
+2011-06-06,2011,6,Jun,Spring,1,Mon,Working day,Clear,23.9,60.0,8.2,673,3875,4548,4939
+2011-06-07,2011,6,Jun,Spring,2,Tue,Working day,Clear,25.3,60.0,12.6,763,4070,4833,4867
+2011-06-08,2011,6,Jun,Spring,3,Wed,Working day,Clear,28.5,62.0,9.2,676,3725,4401,4255
+2011-06-09,2011,6,Jun,Spring,4,Thu,Working day,Mist/Cloudy,30.0,57.0,10.0,563,3352,3915,3712
+2011-06-10,2011,6,Jun,Spring,5,Fri,Working day,Clear,27.5,60.0,9.4,815,3771,4586,4712
+2011-06-11,2011,6,Jun,Spring,6,Sat,Weekend,Clear,26.1,65.0,10.4,1729,3237,4966,4853
+2011-06-12,2011,6,Jun,Spring,0,Sun,Weekend,Clear,24.5,75.0,11.0,1467,2993,4460,4345
+2011-06-13,2011,6,Jun,Spring,1,Mon,Working day,Clear,21.8,49.0,20.5,863,4157,5020,4802
+2011-06-14,2011,6,Jun,Spring,2,Tue,Working day,Clear,20.4,51.0,18.0,727,4164,4891,4862
+2011-06-15,2011,6,Jun,Spring,3,Wed,Working day,Clear,21.5,47.0,11.3,769,4411,5180,5038
+2011-06-16,2011,6,Jun,Spring,4,Thu,Working day,Mist/Cloudy,21.5,69.0,13.8,545,3222,3767,4581
+2011-06-17,2011,6,Jun,Spring,5,Fri,Working day,Clear,22.5,74.0,9.6,863,3981,4844,4654
+2011-06-18,2011,6,Jun,Spring,6,Sat,Weekend,Clear,24.7,67.0,8.0,1807,3312,5119,5064
+2011-06-19,2011,6,Jun,Spring,0,Sun,Weekend,Mist/Cloudy,24.9,67.0,6.8,1639,3105,4744,4759
+2011-06-20,2011,6,Jun,Spring,1,Mon,Working day,Mist/Cloudy,21.8,75.0,10.4,699,3311,4010,4237
+2011-06-21,2011,6,Jun,Summer,2,Tue,Working day,Mist/Cloudy,24.0,77.0,11.5,774,4061,4835,4246
+2011-06-22,2011,6,Jun,Summer,3,Wed,Working day,Clear,26.5,71.0,11.5,661,3846,4507,4468
+2011-06-23,2011,6,Jun,Summer,4,Thu,Working day,Mist/Cloudy,26.2,70.0,16.0,746,4044,4790,4276
+2011-06-24,2011,6,Jun,Summer,5,Fri,Working day,Clear,26.0,57.0,14.9,969,4022,4991,4812
+2011-06-25,2011,6,Jun,Summer,6,Sat,Weekend,Clear,24.7,48.0,14.0,1782,3420,5202,5289
+2011-06-26,2011,6,Jun,Summer,0,Sun,Weekend,Clear,24.0,51.0,6.3,1920,3385,5305,5109
+2011-06-27,2011,6,Jun,Summer,1,Mon,Working day,Mist/Cloudy,24.1,66.0,7.2,854,3854,4708,4702
+2011-06-28,2011,6,Jun,Summer,2,Tue,Working day,Clear,27.0,63.0,9.7,732,3916,4648,4566
+2011-06-29,2011,6,Jun,Summer,3,Wed,Working day,Clear,26.2,50.0,17.5,848,4377,5225,4903
+2011-06-30,2011,6,Jun,Summer,4,Thu,Working day,Clear,24.7,43.0,12.4,1027,4488,5515,5042
+2011-07-01,2011,7,Jul,Summer,5,Fri,Working day,Clear,26.0,40.0,6.9,1246,4116,5362,5257
+2011-07-02,2011,7,Jul,Summer,6,Sat,Weekend,Clear,26.7,44.0,7.7,2204,2915,5119,5214
+2011-07-03,2011,7,Jul,Summer,0,Sun,Weekend,Mist/Cloudy,25.7,68.0,15.3,2282,2367,4649,4542
+2011-07-04,2011,7,Jul,Summer,1,Mon,Holiday,Mist/Cloudy,26.2,64.0,5.5,3065,2978,6043,4466
+2011-07-05,2011,7,Jul,Summer,2,Tue,Working day,Clear,27.1,59.0,8.5,1031,3634,4665,4775
+2011-07-06,2011,7,Jul,Summer,3,Wed,Working day,Clear,25.8,74.0,10.0,784,3845,4629,4689
+2011-07-07,2011,7,Jul,Summer,4,Thu,Working day,Clear,27.2,65.0,10.7,754,3838,4592,4757
+2011-07-08,2011,7,Jul,Summer,5,Fri,Working day,Mist/Cloudy,25.3,76.0,15.1,692,3348,4040,4138
+2011-07-09,2011,7,Jul,Summer,6,Sat,Weekend,Clear,26.5,61.0,11.3,1988,3348,5336,5056
+2011-07-10,2011,7,Jul,Summer,0,Sun,Weekend,Clear,27.1,58.0,12.3,1743,3138,4881,4621
+2011-07-11,2011,7,Jul,Summer,1,Mon,Working day,Clear,27.8,64.0,18.9,723,3363,4086,4461
+2011-07-12,2011,7,Jul,Summer,2,Tue,Working day,Clear,29.3,56.0,13.4,662,3596,4258,4235
+2011-07-13,2011,7,Jul,Summer,3,Wed,Working day,Clear,27.1,63.0,9.8,748,3594,4342,4709
+2011-07-14,2011,7,Jul,Summer,4,Thu,Working day,Clear,24.0,48.0,16.1,888,4196,5084,5271
+2011-07-15,2011,7,Jul,Summer,5,Fri,Working day,Clear,23.2,59.0,12.2,1318,4220,5538,5044
+2011-07-16,2011,7,Jul,Summer,6,Sat,Weekend,Clear,24.3,58.0,14.0,2418,3505,5923,5018
+2011-07-17,2011,7,Jul,Summer,0,Sun,Weekend,Clear,25.8,60.0,16.4,2006,3296,5302,4929
+2011-07-18,2011,7,Jul,Summer,1,Mon,Working day,Clear,27.1,65.0,14.5,841,3617,4458,4458
+2011-07-19,2011,7,Jul,Summer,2,Tue,Working day,Clear,28.5,65.0,8.8,752,3789,4541,4359
+2011-07-20,2011,7,Jul,Summer,3,Wed,Working day,Clear,28.1,71.0,7.6,644,3688,4332,4452
+2011-07-21,2011,7,Jul,Summer,4,Thu,Working day,Mist/Cloudy,30.3,69.0,14.9,632,3152,3784,3828
+2011-07-22,2011,7,Jul,Summer,5,Fri,Working day,Clear,31.9,58.0,8.9,562,2825,3387,3717
+2011-07-23,2011,7,Jul,Summer,6,Sat,Weekend,Clear,31.9,50.0,8.8,987,2298,3285,3719
+2011-07-24,2011,7,Jul,Summer,0,Sun,Weekend,Clear,31.0,55.0,11.3,1050,2556,3606,4082
+2011-07-25,2011,7,Jul,Summer,1,Mon,Working day,Clear,26.9,76.0,6.1,568,3272,3840,4604
+2011-07-26,2011,7,Jul,Summer,2,Tue,Working day,Clear,28.3,54.0,13.4,750,3840,4590,4464
+2011-07-27,2011,7,Jul,Summer,3,Wed,Working day,Clear,28.4,40.0,12.3,755,3901,4656,4790
+2011-07-28,2011,7,Jul,Summer,4,Thu,Working day,Clear,28.6,58.0,12.0,606,3784,4390,4499
+2011-07-29,2011,7,Jul,Summer,5,Fri,Working day,Clear,31.4,54.0,11.7,670,3176,3846,3624
+2011-07-30,2011,7,Jul,Summer,6,Sat,Weekend,Clear,29.8,47.0,11.3,1559,2916,4475,4278
+2011-07-31,2011,7,Jul,Summer,0,Sun,Weekend,Clear,29.9,48.0,11.0,1524,2778,4302,4167
+2011-08-01,2011,8,Aug,Summer,1,Mon,Working day,Clear,28.3,55.0,10.5,729,3537,4266,4406
+2011-08-02,2011,8,Aug,Summer,2,Tue,Working day,Clear,28.8,49.0,13.8,801,4044,4845,4653
+2011-08-03,2011,8,Aug,Summer,3,Wed,Working day,Mist/Cloudy,26.4,66.0,9.1,467,3107,3574,4743
+2011-08-04,2011,8,Aug,Summer,4,Thu,Working day,Mist/Cloudy,25.4,76.0,13.2,799,3777,4576,4097
+2011-08-05,2011,8,Aug,Summer,5,Fri,Working day,Clear,25.4,63.0,12.4,1023,3843,4866,4982
+2011-08-06,2011,8,Aug,Summer,6,Sat,Weekend,Mist/Cloudy,25.7,76.0,15.3,1521,2773,4294,4191
+2011-08-07,2011,8,Aug,Summer,0,Sun,Weekend,Clear,26.9,75.0,13.5,1298,2487,3785,4339
+2011-08-08,2011,8,Aug,Summer,1,Mon,Working day,Clear,28.0,59.0,12.9,846,3480,4326,4416
+2011-08-09,2011,8,Aug,Summer,2,Tue,Working day,Clear,28.4,57.0,10.1,907,3695,4602,4394
+2011-08-10,2011,8,Aug,Summer,3,Wed,Working day,Clear,28.0,42.0,13.4,884,3896,4780,4727
+2011-08-11,2011,8,Aug,Summer,4,Thu,Working day,Clear,25.7,42.0,11.0,812,3980,4792,5043
+2011-08-12,2011,8,Aug,Summer,5,Fri,Working day,Clear,25.3,42.0,8.4,1051,3854,4905,5325
+2011-08-13,2011,8,Aug,Summer,6,Sat,Weekend,Mist/Cloudy,24.2,73.0,14.2,1504,2646,4150,4528
+2011-08-14,2011,8,Aug,Summer,0,Sun,Weekend,Mist/Cloudy,23.8,82.0,14.9,1338,2482,3820,4038
+2011-08-15,2011,8,Aug,Summer,1,Mon,Working day,Clear,23.3,71.0,14.0,775,3563,4338,4413
+2011-08-16,2011,8,Aug,Summer,2,Tue,Working day,Clear,24.9,58.0,15.8,721,4004,4725,4725
+2011-08-17,2011,8,Aug,Summer,3,Wed,Working day,Clear,26.0,58.0,9.6,668,4026,4694,4882
+2011-08-18,2011,8,Aug,Summer,4,Thu,Working day,Clear,25.4,65.0,15.6,639,3166,3805,4636
+2011-08-19,2011,8,Aug,Summer,5,Fri,Working day,Mist/Cloudy,24.2,72.0,9.3,797,3356,4153,4562
+2011-08-20,2011,8,Aug,Summer,6,Sat,Weekend,Clear,24.8,67.0,7.0,1914,3277,5191,5185
+2011-08-21,2011,8,Aug,Summer,0,Sun,Weekend,Clear,25.4,77.0,16.7,1249,2624,3873,3989
+2011-08-22,2011,8,Aug,Summer,1,Mon,Working day,Clear,24.5,47.0,18.5,833,3925,4758,4826
+2011-08-23,2011,8,Aug,Summer,2,Tue,Working day,Clear,22.1,46.0,9.8,1281,4614,5895,5034
+2011-08-24,2011,8,Aug,Summer,3,Wed,Working day,Clear,23.6,60.0,17.0,949,4181,5130,4766
+2011-08-25,2011,8,Aug,Summer,4,Thu,Working day,Mist/Cloudy,24.2,77.0,14.1,435,3107,3542,4177
+2011-08-26,2011,8,Aug,Summer,5,Fri,Working day,Clear,24.9,76.0,5.6,768,3893,4661,4698
+2011-08-27,2011,8,Aug,Summer,6,Sat,Weekend,Mist/Cloudy,24.0,85.0,25.2,226,889,1115,3622
+2011-08-28,2011,8,Aug,Summer,0,Sun,Weekend,Clear,25.2,56.0,20.4,1415,2919,4334,4748
+2011-08-29,2011,8,Aug,Summer,1,Mon,Working day,Clear,21.9,55.0,10.7,729,3905,4634,4811
+2011-08-30,2011,8,Aug,Summer,2,Tue,Working day,Clear,22.0,55.0,8.4,775,4429,5204,5129
+2011-08-31,2011,8,Aug,Summer,3,Wed,Working day,Clear,22.9,60.0,5.6,688,4370,5058,5156
+2011-09-01,2011,9,Sep,Summer,4,Thu,Working day,Clear,22.8,64.0,9.5,783,4332,5115,5132
+2011-09-02,2011,9,Sep,Summer,5,Fri,Working day,Mist/Cloudy,22.2,73.0,9.4,875,3852,4727,4706
+2011-09-03,2011,9,Sep,Summer,6,Sat,Weekend,Clear,23.5,72.0,12.4,1935,2549,4484,5038
+2011-09-04,2011,9,Sep,Summer,0,Sun,Weekend,Clear,25.3,74.0,13.8,2521,2419,4940,4450
+2011-09-05,2011,9,Sep,Summer,1,Mon,Holiday,Mist/Cloudy,23.6,79.0,14.3,1236,2115,3351,3999
+2011-09-06,2011,9,Sep,Summer,2,Tue,Working day,Light rain/snow,17.4,89.0,23.0,204,2506,2710,2095
+2011-09-07,2011,9,Sep,Summer,3,Wed,Working day,Light rain/snow,20.2,92.0,6.5,118,1878,1996,3720
+2011-09-08,2011,9,Sep,Summer,4,Thu,Working day,Light rain/snow,21.8,94.0,12.9,153,1689,1842,3364
+2011-09-09,2011,9,Sep,Summer,5,Fri,Working day,Mist/Cloudy,22.6,90.0,8.3,417,3127,3544,4412
+2011-09-10,2011,9,Sep,Summer,6,Sat,Weekend,Clear,23.0,75.0,10.3,1750,3595,5345,4967
+2011-09-11,2011,9,Sep,Summer,0,Sun,Weekend,Clear,22.7,71.0,7.7,1633,3413,5046,4892
+2011-09-12,2011,9,Sep,Summer,1,Mon,Working day,Clear,22.3,69.0,6.0,690,4023,4713,4938
+2011-09-13,2011,9,Sep,Summer,2,Tue,Working day,Clear,22.6,71.0,9.5,701,4062,4763,4784
+2011-09-14,2011,9,Sep,Summer,3,Wed,Working day,Clear,23.6,70.0,11.2,647,4138,4785,4931
+2011-09-15,2011,9,Sep,Summer,4,Thu,Working day,Mist/Cloudy,19.1,71.0,18.2,428,3231,3659,4072
+2011-09-16,2011,9,Sep,Summer,5,Fri,Working day,Mist/Cloudy,14.1,59.0,11.0,742,4018,4760,3890
+2011-09-17,2011,9,Sep,Summer,6,Sat,Weekend,Mist/Cloudy,15.1,72.0,12.7,1434,3077,4511,4442
+2011-09-18,2011,9,Sep,Summer,0,Sun,Weekend,Clear,15.9,70.0,12.0,1353,2921,4274,4597
+2011-09-19,2011,9,Sep,Summer,1,Mon,Working day,Mist/Cloudy,17.8,69.0,10.2,691,3848,4539,4561
+2011-09-20,2011,9,Sep,Summer,2,Tue,Working day,Mist/Cloudy,18.4,88.0,9.0,438,3203,3641,3986
+2011-09-21,2011,9,Sep,Summer,3,Wed,Working day,Mist/Cloudy,20.0,90.0,6.5,539,3813,4352,3911
+2011-09-22,2011,9,Sep,Summer,4,Thu,Working day,Mist/Cloudy,21.5,90.0,8.6,555,4240,4795,3957
+2011-09-23,2011,9,Sep,Fall,5,Fri,Working day,Mist/Cloudy,20.6,97.0,5.3,258,2137,2395,4257
+2011-09-24,2011,9,Sep,Fall,6,Sat,Weekend,Mist/Cloudy,20.5,86.0,5.3,1776,3647,5423,4704
+2011-09-25,2011,9,Sep,Fall,0,Sun,Weekend,Mist/Cloudy,21.8,84.0,3.4,1544,3466,5010,4650
+2011-09-26,2011,9,Sep,Fall,1,Mon,Working day,Mist/Cloudy,22.5,85.0,7.4,684,3946,4630,4277
+2011-09-27,2011,9,Sep,Fall,2,Tue,Working day,Mist/Cloudy,21.9,89.0,7.9,477,3643,4120,4414
+2011-09-28,2011,9,Sep,Fall,3,Wed,Working day,Mist/Cloudy,21.8,85.0,10.0,480,3427,3907,4153
+2011-09-29,2011,9,Sep,Fall,4,Thu,Working day,Clear,21.0,70.0,11.6,653,4186,4839,4947
+2011-09-30,2011,9,Sep,Fall,5,Fri,Working day,Clear,18.5,65.0,13.8,830,4372,5202,4966
+2011-10-01,2011,10,Oct,Fall,6,Sat,Weekend,Mist/Cloudy,11.3,75.0,19.6,480,1949,2429,3210
+2011-10-02,2011,10,Oct,Fall,0,Sun,Weekend,Mist/Cloudy,8.8,79.0,14.9,616,2302,2918,3116
+2011-10-03,2011,10,Oct,Fall,1,Mon,Working day,Mist/Cloudy,10.1,76.0,5.6,330,3240,3570,3840
+2011-10-04,2011,10,Oct,Fall,2,Tue,Working day,Clear,14.8,71.0,13.8,486,3970,4456,4263
+2011-10-05,2011,10,Oct,Fall,3,Wed,Working day,Clear,17.3,65.0,11.9,559,4267,4826,4836
+2011-10-06,2011,10,Oct,Fall,4,Thu,Working day,Clear,15.2,62.0,9.0,639,4126,4765,4703
+2011-10-07,2011,10,Oct,Fall,5,Fri,Working day,Clear,16.0,68.0,1.5,949,4036,4985,5125
+2011-10-08,2011,10,Oct,Fall,6,Sat,Weekend,Clear,16.5,70.0,3.0,2235,3174,5409,5542
+2011-10-09,2011,10,Oct,Fall,0,Sun,Weekend,Clear,17.4,73.0,4.3,2397,3114,5511,4929
+2011-10-10,2011,10,Oct,Fall,1,Mon,Holiday,Clear,18.8,73.0,2.8,1514,3603,5117,4897
+2011-10-11,2011,10,Oct,Fall,2,Tue,Working day,Mist/Cloudy,18.6,81.0,9.6,667,3896,4563,4191
+2011-10-12,2011,10,Oct,Fall,3,Wed,Working day,Light rain/snow,17.5,91.0,16.6,217,2199,2416,2772
+2011-10-13,2011,10,Oct,Fall,4,Thu,Working day,Mist/Cloudy,19.7,90.0,9.5,290,2623,2913,3860
+2011-10-14,2011,10,Oct,Fall,5,Fri,Working day,Mist/Cloudy,17.9,72.0,15.0,529,3115,3644,4531
+2011-10-15,2011,10,Oct,Fall,6,Sat,Weekend,Clear,15.8,48.0,17.3,1899,3318,5217,5025
+2011-10-16,2011,10,Oct,Fall,0,Sun,Weekend,Clear,16.0,49.0,18.9,1748,3293,5041,4538
+2011-10-17,2011,10,Oct,Fall,1,Mon,Working day,Clear,17.1,58.0,11.8,713,3857,4570,4805
+2011-10-18,2011,10,Oct,Fall,2,Tue,Working day,Mist/Cloudy,17.0,70.0,7.4,637,4111,4748,4902
+2011-10-19,2011,10,Oct,Fall,3,Wed,Working day,Light rain/snow,17.5,90.0,16.3,254,2170,2424,2911
+2011-10-20,2011,10,Oct,Fall,4,Thu,Working day,Clear,14.4,64.0,28.3,471,3724,4195,3386
+2011-10-21,2011,10,Oct,Fall,5,Fri,Working day,Clear,12.1,57.0,14.8,676,3628,4304,3864
+2011-10-22,2011,10,Oct,Fall,6,Sat,Weekend,Clear,11.9,63.0,6.2,1499,2809,4308,4517
+2011-10-23,2011,10,Oct,Fall,0,Sun,Weekend,Clear,11.8,74.0,6.7,1619,2762,4381,4053
+2011-10-24,2011,10,Oct,Fall,1,Mon,Working day,Clear,13.8,77.0,8.0,699,3488,4187,4067
+2011-10-25,2011,10,Oct,Fall,2,Tue,Working day,Clear,14.2,62.0,11.2,695,3992,4687,4384
+2011-10-26,2011,10,Oct,Fall,3,Wed,Working day,Mist/Cloudy,14.8,72.0,10.0,404,3490,3894,4421
+2011-10-27,2011,10,Oct,Fall,4,Thu,Working day,Mist/Cloudy,14.1,81.0,13.3,240,2419,2659,3714
+2011-10-28,2011,10,Oct,Fall,5,Fri,Working day,Mist/Cloudy,7.5,59.0,15.4,456,3291,3747,3652
+2011-10-29,2011,10,Oct,Fall,6,Sat,Weekend,Light rain/snow,3.9,88.0,23.5,57,570,627,1009
+2011-10-30,2011,10,Oct,Fall,0,Sun,Weekend,Clear,7.0,62.0,11.8,885,2446,3331,3483
+2011-10-31,2011,10,Oct,Fall,1,Mon,Working day,Clear,8.0,70.0,7.1,362,3307,3669,3500
+2011-11-01,2011,11,Nov,Fall,2,Tue,Working day,Clear,10.8,68.0,9.1,410,3658,4068,3446
+2011-11-02,2011,11,Nov,Fall,3,Wed,Working day,Clear,9.7,72.0,5.5,370,3816,4186,3756
+2011-11-03,2011,11,Nov,Fall,4,Thu,Working day,Clear,11.2,70.0,9.2,318,3656,3974,3525
+2011-11-04,2011,11,Nov,Fall,5,Fri,Working day,Mist/Cloudy,11.0,62.0,18.2,470,3576,4046,3344
+2011-11-05,2011,11,Nov,Fall,6,Sat,Weekend,Clear,7.4,52.0,12.7,1156,2770,3926,3416
+2011-11-06,2011,11,Nov,Fall,0,Sun,Weekend,Clear,8.4,73.0,6.2,952,2697,3649,3444
+2011-11-07,2011,11,Nov,Fall,1,Mon,Working day,Clear,10.6,76.0,3.8,373,3662,4035,3651
+2011-11-08,2011,11,Nov,Fall,2,Tue,Working day,Clear,11.2,72.0,4.6,376,3829,4205,3900
+2011-11-09,2011,11,Nov,Fall,3,Wed,Working day,Clear,10.8,76.0,4.2,305,3804,4109,3776
+2011-11-10,2011,11,Nov,Fall,4,Thu,Working day,Mist/Cloudy,9.9,81.0,12.7,190,2743,2933,3031
+2011-11-11,2011,11,Nov,Fall,5,Fri,Holiday,Clear,7.2,45.0,21.1,440,2928,3368,2936
+2011-11-12,2011,11,Nov,Fall,6,Sat,Weekend,Clear,8.8,55.0,14.2,1275,2792,4067,3416
+2011-11-13,2011,11,Nov,Fall,0,Sun,Weekend,Clear,12.7,46.0,18.9,1004,2713,3717,3782
+2011-11-14,2011,11,Nov,Fall,1,Mon,Working day,Clear,16.9,59.0,20.5,595,3891,4486,4306
+2011-11-15,2011,11,Nov,Fall,2,Tue,Working day,Mist/Cloudy,16.9,69.0,13.4,449,3746,4195,4318
+2011-11-16,2011,11,Nov,Fall,3,Wed,Working day,Light rain/snow,13.5,93.0,9.2,145,1672,1817,2351
+2011-11-17,2011,11,Nov,Fall,4,Thu,Working day,Mist/Cloudy,8.1,58.0,20.5,139,2914,3053,3347
+2011-11-18,2011,11,Nov,Fall,5,Fri,Working day,Clear,4.9,41.0,11.3,245,3147,3392,3438
+2011-11-19,2011,11,Nov,Fall,6,Sat,Weekend,Clear,7.5,50.0,15.0,943,2720,3663,3663
+2011-11-20,2011,11,Nov,Fall,0,Sun,Weekend,Mist/Cloudy,13.8,68.0,12.5,787,2733,3520,3777
+2011-11-21,2011,11,Nov,Fall,1,Mon,Working day,Light rain/snow,13.0,91.0,9.2,220,2545,2765,1968
+2011-11-22,2011,11,Nov,Fall,2,Tue,Working day,Light rain/snow,11.6,96.0,8.0,69,1538,1607,2236
+2011-11-23,2011,11,Nov,Fall,3,Wed,Working day,Mist/Cloudy,12.7,76.0,22.5,112,2454,2566,3386
+2011-11-24,2011,11,Nov,Fall,4,Thu,Holiday,Clear,9.5,55.0,11.2,560,935,1495,3355
+2011-11-25,2011,11,Nov,Fall,5,Fri,Working day,Clear,9.6,64.0,6.6,1095,1697,2792,4039
+2011-11-26,2011,11,Nov,Fall,6,Sat,Weekend,Clear,9.7,68.0,4.6,1249,1819,3068,3859
+2011-11-27,2011,11,Nov,Fall,0,Sun,Weekend,Clear,13.6,70.0,14.0,810,2261,3071,4143
+2011-11-28,2011,11,Nov,Fall,1,Mon,Working day,Clear,15.7,74.0,9.5,253,3614,3867,4436
+2011-11-29,2011,11,Nov,Fall,2,Tue,Working day,Mist/Cloudy,13.5,83.0,17.3,96,2818,2914,3282
+2011-11-30,2011,11,Nov,Fall,3,Wed,Working day,Clear,7.3,61.0,18.2,188,3425,3613,3429
+2011-12-01,2011,12,Dec,Fall,4,Thu,Working day,Clear,6.7,52.0,14.8,182,3545,3727,3448
+2011-12-02,2011,12,Dec,Fall,5,Fri,Working day,Clear,6.8,63.0,6.8,268,3672,3940,3892
+2011-12-03,2011,12,Dec,Fall,6,Sat,Weekend,Clear,6.1,61.0,6.4,706,2908,3614,3673
+2011-12-04,2011,12,Dec,Fall,0,Sun,Weekend,Clear,7.5,78.0,5.6,634,2851,3485,3280
+2011-12-05,2011,12,Dec,Fall,1,Mon,Working day,Mist/Cloudy,10.1,83.0,4.2,233,3578,3811,3485
+2011-12-06,2011,12,Dec,Fall,2,Tue,Working day,Light rain/snow,13.7,95.0,15.6,126,2468,2594,1479
+2011-12-07,2011,12,Dec,Fall,3,Wed,Working day,Light rain/snow,11.3,97.0,17.8,50,655,705,1943
+2011-12-08,2011,12,Dec,Fall,4,Thu,Working day,Clear,4.5,58.0,16.1,150,3172,3322,3298
+2011-12-09,2011,12,Dec,Fall,5,Fri,Working day,Clear,5.7,70.0,5.5,261,3359,3620,3646
+2011-12-10,2011,12,Dec,Fall,6,Sat,Weekend,Clear,4.9,51.0,15.6,502,2688,3190,3043
+2011-12-11,2011,12,Dec,Fall,0,Sun,Weekend,Clear,2.4,49.0,4.5,377,2366,2743,2852
+2011-12-12,2011,12,Dec,Fall,1,Mon,Working day,Clear,3.2,67.0,4.3,143,3167,3310,2945
+2011-12-13,2011,12,Dec,Fall,2,Tue,Working day,Clear,5.3,59.0,9.4,155,3368,3523,3425
+2011-12-14,2011,12,Dec,Fall,3,Wed,Working day,Mist/Cloudy,6.9,66.0,4.1,178,3562,3740,3686
+2011-12-15,2011,12,Dec,Fall,4,Thu,Working day,Mist/Cloudy,11.9,63.0,18.0,181,3528,3709,3425
+2011-12-16,2011,12,Dec,Fall,5,Fri,Working day,Mist/Cloudy,9.6,50.0,17.5,178,3399,3577,3509
+2011-12-17,2011,12,Dec,Fall,6,Sat,Weekend,Mist/Cloudy,4.1,56.0,16.3,275,2464,2739,2877
+2011-12-18,2011,12,Dec,Fall,0,Sun,Weekend,Clear,3.2,59.0,11.4,220,2211,2431,2642
+2011-12-19,2011,12,Dec,Fall,1,Mon,Working day,Clear,5.0,64.0,11.6,260,3143,3403,3304
+2011-12-20,2011,12,Dec,Fall,2,Tue,Working day,Mist/Cloudy,10.1,60.0,4.1,216,3534,3750,3966
+2011-12-21,2011,12,Dec,Winter,3,Wed,Working day,Mist/Cloudy,12.1,86.0,14.8,107,2553,2660,2109
+2011-12-22,2011,12,Dec,Winter,4,Thu,Working day,Mist/Cloudy,11.9,76.0,3.2,227,2841,3068,3075
+2011-12-23,2011,12,Dec,Winter,5,Fri,Working day,Clear,9.5,69.0,18.4,163,2046,2209,2067
+2011-12-24,2011,12,Dec,Winter,6,Sat,Weekend,Clear,6.2,54.0,12.8,155,856,1011,2060
+2011-12-25,2011,12,Dec,Winter,0,Sun,Weekend,Clear,4.9,68.0,10.4,303,451,754,1839
+2011-12-26,2011,12,Dec,Winter,1,Mon,Holiday,Clear,7.1,51.0,16.0,430,887,1317,1601
+2011-12-27,2011,12,Dec,Winter,2,Tue,Working day,Mist/Cloudy,7.3,76.0,12.6,103,1059,1162,1720
+2011-12-28,2011,12,Dec,Winter,3,Wed,Working day,Clear,6.1,50.0,19.7,255,2047,2302,2028
+2011-12-29,2011,12,Dec,Winter,4,Thu,Working day,Clear,3.7,57.0,8.0,254,2169,2423,1436
+2011-12-30,2011,12,Dec,Winter,5,Fri,Working day,Clear,6.6,64.0,9.0,491,2508,2999,2154
+2011-12-31,2011,12,Dec,Winter,6,Sat,Weekend,Clear,11.3,62.0,14.8,665,1820,2485,2494
+2012-01-01,2012,1,Jan,Winter,0,Sun,Weekend,Clear,9.4,69.0,12.9,686,1608,2294,3929
+2012-01-02,2012,1,Jan,Winter,1,Mon,Holiday,Clear,4.8,38.0,22.1,244,1707,1951,2505
+2012-01-03,2012,1,Jan,Winter,2,Tue,Working day,Clear,-1.0,44.0,24.5,89,2147,2236,2063
+2012-01-04,2012,1,Jan,Winter,3,Wed,Working day,Mist/Cloudy,-2.9,41.0,12.4,95,2273,2368,2855
+2012-01-05,2012,1,Jan,Winter,4,Thu,Working day,Clear,4.5,52.0,8.7,140,3132,3272,3331
+2012-01-06,2012,1,Jan,Winter,5,Fri,Working day,Clear,7.7,54.0,11.2,307,3791,4098,4203
+2012-01-07,2012,1,Jan,Winter,6,Sat,Weekend,Clear,10.5,53.0,11.7,1070,3451,4521,5078
+2012-01-08,2012,1,Jan,Winter,0,Sun,Weekend,Clear,7.9,46.0,12.8,599,2826,3425,3906
+2012-01-09,2012,1,Jan,Winter,1,Mon,Working day,Mist/Cloudy,2.5,70.0,6.6,106,2270,2376,2396
+2012-01-10,2012,1,Jan,Winter,2,Tue,Working day,Clear,6.5,65.0,12.6,173,3425,3598,3981
+2012-01-11,2012,1,Jan,Winter,3,Wed,Working day,Mist/Cloudy,4.9,85.0,8.8,92,2085,2177,2404
+2012-01-12,2012,1,Jan,Winter,4,Thu,Working day,Mist/Cloudy,10.0,80.0,12.1,269,3828,4097,3446
+2012-01-13,2012,1,Jan,Winter,5,Fri,Working day,Clear,4.9,51.0,25.3,174,3040,3214,2599
+2012-01-14,2012,1,Jan,Winter,6,Sat,Weekend,Clear,0.5,46.0,12.5,333,2160,2493,2748
+2012-01-15,2012,1,Jan,Winter,0,Sun,Weekend,Clear,-0.2,42.0,16.8,284,2027,2311,2423
+2012-01-16,2012,1,Jan,Winter,1,Mon,Holiday,Clear,0.9,52.0,15.5,217,2081,2298,2102
+2012-01-17,2012,1,Jan,Winter,2,Tue,Working day,Mist/Cloudy,9.5,72.0,23.4,127,2808,2935,2749
+2012-01-18,2012,1,Jan,Winter,3,Wed,Working day,Clear,6.3,44.0,27.8,109,3267,3376,3358
+2012-01-19,2012,1,Jan,Winter,4,Thu,Working day,Clear,0.9,50.0,14.8,130,3162,3292,2820
+2012-01-20,2012,1,Jan,Winter,5,Fri,Working day,Mist/Cloudy,2.2,45.0,13.6,115,3048,3163,2820
+2012-01-21,2012,1,Jan,Winter,6,Sat,Weekend,Mist/Cloudy,0.1,83.0,14.9,67,1234,1301,1670
+2012-01-22,2012,1,Jan,Winter,0,Sun,Weekend,Mist/Cloudy,-0.4,80.0,13.4,196,1781,1977,1261
+2012-01-23,2012,1,Jan,Winter,1,Mon,Working day,Mist/Cloudy,2.3,91.0,7.4,145,2287,2432,1969
+2012-01-24,2012,1,Jan,Winter,2,Tue,Working day,Clear,8.1,84.0,8.3,439,3900,4339,3431
+2012-01-25,2012,1,Jan,Winter,3,Wed,Working day,Clear,5.8,64.0,10.8,467,3803,4270,3854
+2012-01-26,2012,1,Jan,Winter,4,Thu,Working day,Mist/Cloudy,8.1,77.0,4.9,244,3831,4075,3838
+2012-01-27,2012,1,Jan,Winter,5,Fri,Working day,Mist/Cloudy,12.0,74.0,23.0,269,3187,3456,4033
+2012-01-28,2012,1,Jan,Winter,6,Sat,Weekend,Clear,6.8,54.0,14.1,775,3248,4023,3851
+2012-01-29,2012,1,Jan,Winter,0,Sun,Weekend,Clear,5.3,31.0,16.1,558,2685,3243,4001
+2012-01-30,2012,1,Jan,Winter,1,Mon,Working day,Clear,4.7,40.0,14.5,126,3498,3624,3171
+2012-01-31,2012,1,Jan,Winter,2,Tue,Working day,Clear,10.3,42.0,17.5,324,4185,4509,5103
+2012-02-01,2012,2,Feb,Winter,3,Wed,Working day,Clear,14.1,51.0,12.7,304,4275,4579,6189
+2012-02-02,2012,2,Feb,Winter,4,Thu,Working day,Mist/Cloudy,10.8,67.0,12.5,190,3571,3761,4462
+2012-02-03,2012,2,Feb,Winter,5,Fri,Working day,Clear,6.7,53.0,12.0,310,3841,4151,4218
+2012-02-04,2012,2,Feb,Winter,6,Sat,Weekend,Mist/Cloudy,4.4,78.0,8.2,384,2448,2832,2321
+2012-02-05,2012,2,Feb,Winter,0,Sun,Weekend,Mist/Cloudy,4.5,69.0,11.8,318,2629,2947,2370
+2012-02-06,2012,2,Feb,Winter,1,Mon,Working day,Clear,5.3,62.0,10.3,206,3578,3784,3785
+2012-02-07,2012,2,Feb,Winter,2,Tue,Working day,Clear,8.6,50.0,9.9,199,4176,4375,4390
+2012-02-08,2012,2,Feb,Winter,3,Wed,Working day,Mist/Cloudy,4.1,72.0,9.0,109,2693,2802,2246
+2012-02-09,2012,2,Feb,Winter,4,Thu,Working day,Clear,4.5,56.0,13.0,163,3667,3830,3106
+2012-02-10,2012,2,Feb,Winter,5,Fri,Working day,Mist/Cloudy,5.2,54.0,7.8,227,3604,3831,4169
+2012-02-11,2012,2,Feb,Winter,6,Sat,Weekend,Light rain/snow,2.5,73.0,19.4,192,1977,2169,1016
+2012-02-12,2012,2,Feb,Winter,0,Sun,Weekend,Clear,-2.0,46.0,27.4,73,1456,1529,1874
+2012-02-13,2012,2,Feb,Winter,1,Mon,Working day,Clear,2.5,41.0,11.2,94,3328,3422,2633
+2012-02-14,2012,2,Feb,Winter,2,Tue,Working day,Mist/Cloudy,7.0,51.0,9.5,135,3787,3922,3952
+2012-02-15,2012,2,Feb,Winter,3,Wed,Working day,Clear,8.4,53.0,12.2,141,4028,4169,4212
+2012-02-16,2012,2,Feb,Winter,4,Thu,Working day,Mist/Cloudy,6.9,75.0,6.1,74,2931,3005,3604
+2012-02-17,2012,2,Feb,Winter,5,Fri,Working day,Clear,8.1,63.0,13.8,349,3805,4154,4280
+2012-02-18,2012,2,Feb,Winter,6,Sat,Weekend,Clear,8.3,53.0,12.8,1435,2883,4318,3995
+2012-02-19,2012,2,Feb,Winter,0,Sun,Weekend,Mist/Cloudy,5.2,52.0,17.0,618,2071,2689,3275
+2012-02-20,2012,2,Feb,Winter,1,Mon,Holiday,Clear,5.2,51.0,15.3,502,2627,3129,3176
+2012-02-21,2012,2,Feb,Winter,2,Tue,Working day,Clear,5.5,59.0,13.8,163,3614,3777,3974
+2012-02-22,2012,2,Feb,Winter,3,Wed,Working day,Clear,10.6,57.0,15.7,394,4379,4773,4880
+2012-02-23,2012,2,Feb,Winter,4,Thu,Working day,Clear,13.3,55.0,12.8,516,4546,5062,5958
+2012-02-24,2012,2,Feb,Winter,5,Fri,Working day,Mist/Cloudy,11.2,74.0,15.9,246,3241,3487,3746
+2012-02-25,2012,2,Feb,Winter,6,Sat,Weekend,Clear,5.7,40.0,28.3,317,2415,2732,2896
+2012-02-26,2012,2,Feb,Winter,0,Sun,Weekend,Clear,5.1,41.0,13.8,515,2874,3389,3688
+2012-02-27,2012,2,Feb,Winter,1,Mon,Working day,Clear,9.2,49.0,18.0,253,4069,4322,4380
+2012-02-28,2012,2,Feb,Winter,2,Tue,Working day,Clear,8.9,40.0,13.0,229,4134,4363,4460
+2012-02-29,2012,2,Feb,Winter,3,Wed,Working day,Mist/Cloudy,8.2,80.0,12.0,65,1769,1834,3457
+2012-03-01,2012,3,Mar,Winter,4,Thu,Working day,Clear,14.8,62.0,15.2,325,4665,4990,6321
+2012-03-02,2012,3,Mar,Winter,5,Fri,Working day,Mist/Cloudy,8.6,66.0,9.7,246,2948,3194,4326
+2012-03-03,2012,3,Mar,Winter,6,Sat,Weekend,Mist/Cloudy,11.5,62.0,10.8,956,3110,4066,4907
+2012-03-04,2012,3,Mar,Winter,0,Sun,Weekend,Clear,7.3,40.0,22.4,710,2713,3423,3624
+2012-03-05,2012,3,Mar,Winter,1,Mon,Working day,Clear,3.4,51.0,15.3,203,3130,3333,2944
+2012-03-06,2012,3,Mar,Winter,2,Tue,Working day,Clear,4.1,46.0,13.5,221,3735,3956,3279
+2012-03-07,2012,3,Mar,Winter,3,Wed,Working day,Clear,11.0,51.0,23.2,432,4484,4916,4148
+2012-03-08,2012,3,Mar,Winter,4,Thu,Working day,Clear,16.8,57.0,29.6,486,4896,5382,5911
+2012-03-09,2012,3,Mar,Winter,5,Fri,Working day,Mist/Cloudy,11.3,41.0,27.8,447,4122,4569,4042
+2012-03-10,2012,3,Mar,Winter,6,Sat,Weekend,Clear,5.5,35.0,15.1,968,3150,4118,3764
+2012-03-11,2012,3,Mar,Winter,0,Sun,Weekend,Clear,9.0,48.0,14.9,1658,3253,4911,4143
+2012-03-12,2012,3,Mar,Winter,1,Mon,Working day,Clear,13.9,49.0,13.9,838,4460,5298,6314
+2012-03-13,2012,3,Mar,Winter,2,Tue,Working day,Clear,18.6,62.0,15.9,762,5085,5847,6832
+2012-03-14,2012,3,Mar,Winter,3,Wed,Working day,Clear,18.9,51.0,7.7,997,5315,6312,7079
+2012-03-15,2012,3,Mar,Winter,4,Thu,Working day,Clear,18.2,58.0,10.0,1005,5187,6192,6757
+2012-03-16,2012,3,Mar,Winter,5,Fri,Working day,Mist/Cloudy,12.5,84.0,7.6,548,3830,4378,5052
+2012-03-17,2012,3,Mar,Winter,6,Sat,Weekend,Mist/Cloudy,16.2,76.0,7.4,3155,4681,7836,6302
+2012-03-18,2012,3,Mar,Winter,0,Sun,Weekend,Mist/Cloudy,14.2,81.0,8.5,2207,3685,5892,5342
+2012-03-19,2012,3,Mar,Winter,1,Mon,Working day,Clear,17.6,73.0,10.9,982,5171,6153,6536
+2012-03-20,2012,3,Mar,Winter,2,Tue,Working day,Clear,18.4,81.0,8.1,1051,5042,6093,6524
+2012-03-21,2012,3,Mar,Spring,3,Wed,Working day,Mist/Cloudy,17.0,82.0,6.0,1122,5108,6230,5921
+2012-03-22,2012,3,Mar,Spring,4,Thu,Working day,Clear,18.0,83.0,7.9,1334,5537,6871,5790
+2012-03-23,2012,3,Mar,Spring,5,Fri,Working day,Mist/Cloudy,20.3,69.0,7.8,2469,5893,8362,6967
+2012-03-24,2012,3,Mar,Spring,6,Sat,Weekend,Mist/Cloudy,15.6,89.0,12.9,1033,2339,3372,5371
+2012-03-25,2012,3,Mar,Spring,0,Sun,Weekend,Mist/Cloudy,12.6,88.0,14.8,1532,3464,4996,4677
+2012-03-26,2012,3,Mar,Spring,1,Mon,Working day,Clear,13.0,48.0,25.9,795,4763,5558,4485
+2012-03-27,2012,3,Mar,Spring,2,Tue,Working day,Clear,7.2,29.0,12.5,531,4571,5102,4055
+2012-03-28,2012,3,Mar,Spring,3,Wed,Working day,Clear,14.8,48.0,19.5,674,5024,5698,6294
+2012-03-29,2012,3,Mar,Spring,4,Thu,Working day,Clear,15.2,44.0,21.4,834,5299,6133,6076
+2012-03-30,2012,3,Mar,Spring,5,Fri,Working day,Mist/Cloudy,9.4,58.0,9.3,796,4663,5459,4355
+2012-03-31,2012,3,Mar,Spring,6,Sat,Weekend,Mist/Cloudy,11.9,74.0,16.8,2301,3934,6235,4766
+2012-04-01,2012,4,Apr,Spring,0,Sun,Weekend,Mist/Cloudy,12.0,68.0,11.5,2347,3694,6041,4993
+2012-04-02,2012,4,Apr,Spring,1,Mon,Working day,Clear,12.4,50.0,20.9,1208,4728,5936,5234
+2012-04-03,2012,4,Apr,Spring,2,Tue,Working day,Clear,13.9,40.0,6.7,1348,5424,6772,6205
+2012-04-04,2012,4,Apr,Spring,3,Wed,Working day,Clear,17.5,47.0,12.1,1058,5378,6436,6935
+2012-04-05,2012,4,Apr,Spring,4,Thu,Working day,Clear,12.4,37.0,14.7,1192,5265,6457,6328
+2012-04-06,2012,4,Apr,Spring,5,Fri,Working day,Clear,11.0,38.0,20.1,1807,4653,6460,4974
+2012-04-07,2012,4,Apr,Spring,6,Sat,Weekend,Clear,12.6,25.0,18.4,3252,3605,6857,6008
+2012-04-08,2012,4,Apr,Spring,0,Sun,Weekend,Clear,15.5,28.0,15.6,2230,2939,5169,6544
+2012-04-09,2012,4,Apr,Spring,1,Mon,Working day,Clear,15.0,32.0,24.0,905,4680,5585,5304
+2012-04-10,2012,4,Apr,Spring,2,Tue,Working day,Clear,13.0,44.0,16.7,819,5099,5918,6258
+2012-04-11,2012,4,Apr,Spring,3,Wed,Working day,Clear,8.4,47.0,19.8,482,4380,4862,4367
+2012-04-12,2012,4,Apr,Spring,4,Thu,Working day,Clear,10.7,47.0,19.5,663,4746,5409,4875
+2012-04-13,2012,4,Apr,Spring,5,Fri,Working day,Clear,12.8,41.0,10.4,1252,5146,6398,6530
+2012-04-14,2012,4,Apr,Spring,6,Sat,Weekend,Clear,15.3,50.0,12.8,2795,4665,7460,6840
+2012-04-15,2012,4,Apr,Spring,0,Sun,Weekend,Clear,20.5,51.0,15.1,2846,4286,7132,7102
+2012-04-16,2012,4,Apr,Spring,1,Mon,Holiday,Clear,23.2,56.0,19.1,1198,5172,6370,6635
+2012-04-17,2012,4,Apr,Spring,2,Tue,Working day,Clear,20.6,39.0,18.3,989,5702,6691,7409
+2012-04-18,2012,4,Apr,Spring,3,Wed,Working day,Mist/Cloudy,13.8,57.0,11.3,347,4020,4367,6038
+2012-04-19,2012,4,Apr,Spring,4,Thu,Working day,Clear,15.4,61.0,4.4,846,5719,6565,6212
+2012-04-20,2012,4,Apr,Spring,5,Fri,Working day,Clear,16.8,69.0,10.0,1340,5950,7290,6577
+2012-04-21,2012,4,Apr,Spring,6,Sat,Weekend,Clear,18.8,68.0,19.0,2541,4083,6624,6881
+2012-04-22,2012,4,Apr,Spring,0,Sun,Weekend,Light rain/snow,10.6,84.0,23.1,120,907,1027,2888
+2012-04-23,2012,4,Apr,Spring,1,Mon,Working day,Mist/Cloudy,7.1,77.0,20.3,195,3019,3214,2853
+2012-04-24,2012,4,Apr,Spring,2,Tue,Working day,Clear,11.4,45.0,16.7,518,5115,5633,5433
+2012-04-25,2012,4,Apr,Spring,3,Wed,Working day,Clear,14.4,43.0,8.0,655,5541,6196,6593
+2012-04-26,2012,4,Apr,Spring,4,Thu,Working day,Mist/Cloudy,15.4,76.0,11.8,475,4551,5026,5670
+2012-04-27,2012,4,Apr,Spring,5,Fri,Working day,Clear,13.5,40.0,23.3,1014,5219,6233,5577
+2012-04-28,2012,4,Apr,Spring,6,Sat,Weekend,Mist/Cloudy,9.7,49.0,8.7,1120,3100,4220,4906
+2012-04-29,2012,4,Apr,Spring,0,Sun,Weekend,Clear,13.5,59.0,7.8,2229,4075,6304,6156
+2012-04-30,2012,4,Apr,Spring,1,Mon,Working day,Mist/Cloudy,13.8,57.0,11.5,665,4907,5572,5743
+2012-05-01,2012,5,May,Spring,2,Tue,Working day,Mist/Cloudy,20.8,66.0,10.5,653,5087,5740,6650
+2012-05-02,2012,5,May,Spring,3,Wed,Working day,Clear,18.5,80.0,9.2,667,5502,6169,5770
+2012-05-03,2012,5,May,Spring,4,Thu,Working day,Mist/Cloudy,18.3,77.0,9.0,764,5657,6421,6332
+2012-05-04,2012,5,May,Spring,5,Fri,Working day,Clear,21.5,74.0,10.9,1069,5227,6296,6764
+2012-05-05,2012,5,May,Spring,6,Sat,Weekend,Mist/Cloudy,21.2,76.0,10.3,2496,4387,6883,6438
+2012-05-06,2012,5,May,Spring,0,Sun,Weekend,Mist/Cloudy,18.4,74.0,10.0,2135,4224,6359,5976
+2012-05-07,2012,5,May,Spring,1,Mon,Working day,Mist/Cloudy,17.3,66.0,15.5,1008,5265,6273,5994
+2012-05-08,2012,5,May,Spring,2,Tue,Working day,Mist/Cloudy,19.3,69.0,19.8,738,4990,5728,6275
+2012-05-09,2012,5,May,Spring,3,Wed,Working day,Mist/Cloudy,19.0,74.0,14.5,620,4097,4717,5580
+2012-05-10,2012,5,May,Spring,4,Thu,Working day,Clear,15.8,55.0,21.0,1026,5546,6572,6518
+2012-05-11,2012,5,May,Spring,5,Fri,Working day,Clear,17.1,36.0,15.9,1319,5711,7030,7167
+2012-05-12,2012,5,May,Spring,6,Sat,Weekend,Clear,18.5,48.0,8.2,2622,4807,7429,7522
+2012-05-13,2012,5,May,Spring,0,Sun,Weekend,Clear,20.8,58.0,15.1,2172,3946,6118,6949
+2012-05-14,2012,5,May,Spring,1,Mon,Working day,Mist/Cloudy,18.9,79.0,14.3,342,2501,2843,5819
+2012-05-15,2012,5,May,Spring,2,Tue,Working day,Mist/Cloudy,20.7,79.0,9.9,625,4490,5115,6192
+2012-05-16,2012,5,May,Spring,3,Wed,Working day,Clear,21.9,70.0,8.2,991,6433,7424,6889
+2012-05-17,2012,5,May,Spring,4,Thu,Working day,Clear,19.9,52.0,15.4,1242,6142,7384,6901
+2012-05-18,2012,5,May,Spring,5,Fri,Working day,Clear,18.5,52.0,9.2,1521,6118,7639,7128
+2012-05-19,2012,5,May,Spring,6,Sat,Weekend,Clear,20.2,46.0,5.6,3410,4884,8294,7634
+2012-05-20,2012,5,May,Spring,0,Sun,Weekend,Clear,21.2,53.0,17.0,2704,4425,7129,7173
+2012-05-21,2012,5,May,Spring,1,Mon,Working day,Mist/Cloudy,20.1,81.0,15.6,630,3729,4359,5891
+2012-05-22,2012,5,May,Spring,2,Tue,Working day,Mist/Cloudy,20.9,77.0,7.9,819,5254,6073,6464
+2012-05-23,2012,5,May,Spring,3,Wed,Working day,Mist/Cloudy,21.2,77.0,6.8,766,4494,5260,6200
+2012-05-24,2012,5,May,Spring,4,Thu,Working day,Clear,22.8,72.0,11.6,1059,5711,6770,6640
+2012-05-25,2012,5,May,Spring,5,Fri,Working day,Clear,24.0,75.0,9.4,1417,5317,6734,6517
+2012-05-26,2012,5,May,Spring,6,Sat,Weekend,Clear,24.5,73.0,13.3,2855,3681,6536,6850
+2012-05-27,2012,5,May,Spring,0,Sun,Weekend,Clear,24.4,70.0,14.4,3283,3308,6591,6723
+2012-05-28,2012,5,May,Spring,1,Mon,Holiday,Clear,25.5,68.0,13.2,2557,3486,6043,6438
+2012-05-29,2012,5,May,Spring,2,Tue,Working day,Clear,26.0,68.0,19.8,880,4863,5743,6627
+2012-05-30,2012,5,May,Spring,3,Wed,Working day,Mist/Cloudy,22.9,67.0,9.0,745,6110,6855,6720
+2012-05-31,2012,5,May,Spring,4,Thu,Working day,Clear,24.0,49.0,13.1,1100,6238,7338,7160
+2012-06-01,2012,6,Jun,Spring,5,Fri,Working day,Mist/Cloudy,22.7,76.0,15.9,533,3594,4127,6098
+2012-06-02,2012,6,Jun,Spring,6,Sat,Weekend,Clear,19.4,55.0,12.5,2795,5325,8120,7155
+2012-06-03,2012,6,Jun,Spring,0,Sun,Weekend,Clear,20.3,49.0,12.3,2494,5147,7641,7130
+2012-06-04,2012,6,Jun,Spring,1,Mon,Working day,Clear,20.1,49.0,19.1,1071,5927,6998,6784
+2012-06-05,2012,6,Jun,Spring,2,Tue,Working day,Mist/Cloudy,17.4,61.0,14.0,968,6033,7001,6476
+2012-06-06,2012,6,Jun,Spring,3,Wed,Working day,Clear,18.0,61.0,5.2,1027,6028,7055,7109
+2012-06-07,2012,6,Jun,Spring,4,Thu,Working day,Clear,20.3,57.0,10.5,1038,6456,7494,7168
+2012-06-08,2012,6,Jun,Spring,5,Fri,Working day,Clear,22.5,47.0,11.8,1488,6248,7736,7392
+2012-06-09,2012,6,Jun,Spring,6,Sat,Weekend,Clear,25.4,44.0,9.7,2708,4790,7498,7470
+2012-06-10,2012,6,Jun,Spring,0,Sun,Weekend,Clear,26.2,54.0,9.0,2224,4374,6598,7160
+2012-06-11,2012,6,Jun,Spring,1,Mon,Working day,Mist/Cloudy,25.9,59.0,13.9,1017,5647,6664,6683
+2012-06-12,2012,6,Jun,Spring,2,Tue,Working day,Mist/Cloudy,22.7,83.0,14.4,477,4495,4972,5682
+2012-06-13,2012,6,Jun,Spring,3,Wed,Working day,Clear,22.8,58.0,23.0,1173,6248,7421,6715
+2012-06-14,2012,6,Jun,Spring,4,Thu,Working day,Clear,22.5,57.0,17.0,1180,6183,7363,6844
+2012-06-15,2012,6,Jun,Spring,5,Fri,Working day,Clear,22.0,59.0,11.8,1563,6102,7665,7290
+2012-06-16,2012,6,Jun,Spring,6,Sat,Weekend,Clear,21.7,50.0,11.2,2963,4739,7702,7503
+2012-06-17,2012,6,Jun,Spring,0,Sun,Weekend,Clear,19.8,60.0,9.7,2634,4344,6978,6838
+2012-06-18,2012,6,Jun,Spring,1,Mon,Working day,Mist/Cloudy,18.7,78.0,11.7,653,4446,5099,5920
+2012-06-19,2012,6,Jun,Spring,2,Tue,Working day,Clear,24.4,69.0,9.9,968,5857,6825,6866
+2012-06-20,2012,6,Jun,Spring,3,Wed,Working day,Clear,28.8,59.0,7.6,872,5339,6211,6383
+2012-06-21,2012,6,Jun,Summer,4,Thu,Working day,Clear,29.9,57.0,8.0,778,5127,5905,6266
+2012-06-22,2012,6,Jun,Summer,5,Fri,Working day,Clear,28.5,57.0,12.3,964,4859,5823,6779
+2012-06-23,2012,6,Jun,Summer,6,Sat,Weekend,Clear,26.4,53.0,12.0,2657,4801,7458,7150
+2012-06-24,2012,6,Jun,Summer,0,Sun,Weekend,Clear,26.9,48.0,9.8,2551,4340,6891,7056
+2012-06-25,2012,6,Jun,Summer,1,Mon,Working day,Clear,25.6,50.0,20.1,1139,5640,6779,7115
+2012-06-26,2012,6,Jun,Summer,2,Tue,Working day,Clear,21.6,37.0,23.3,1077,6365,7442,6798
+2012-06-27,2012,6,Jun,Summer,3,Wed,Working day,Clear,24.8,36.0,18.2,1077,6258,7335,7401
+2012-06-28,2012,6,Jun,Summer,4,Thu,Working day,Clear,27.2,42.0,11.5,921,5958,6879,7156
+2012-06-29,2012,6,Jun,Summer,5,Fri,Working day,Clear,31.2,49.0,11.1,829,4634,5463,5890
+2012-06-30,2012,6,Jun,Summer,6,Sat,Weekend,Clear,28.0,60.0,10.8,1455,4232,5687,7048
+2012-07-01,2012,7,Jul,Summer,0,Sun,Weekend,Clear,30.3,52.0,11.3,1421,4110,5531,6199
+2012-07-02,2012,7,Jul,Summer,1,Mon,Working day,Clear,28.7,45.0,13.1,904,5323,6227,6640
+2012-07-03,2012,7,Jul,Summer,2,Tue,Working day,Clear,28.7,49.0,8.5,1052,5608,6660,6861
+2012-07-04,2012,7,Jul,Summer,3,Wed,Holiday,Clear,29.1,54.0,9.0,2562,4841,7403,5763
+2012-07-05,2012,7,Jul,Summer,4,Thu,Working day,Clear,30.9,46.0,13.0,1405,4836,6241,5942
+2012-07-06,2012,7,Jul,Summer,5,Fri,Working day,Clear,30.9,45.0,9.8,1366,4841,6207,5725
+2012-07-07,2012,7,Jul,Summer,6,Sat,Weekend,Clear,32.5,49.0,11.0,1448,3392,4840,5935
+2012-07-08,2012,7,Jul,Summer,0,Sun,Weekend,Clear,30.7,57.0,8.4,1203,3469,4672,6245
+2012-07-09,2012,7,Jul,Summer,1,Mon,Working day,Mist/Cloudy,25.4,68.0,12.1,998,5571,6569,6702
+2012-07-10,2012,7,Jul,Summer,2,Tue,Working day,Mist/Cloudy,25.9,67.0,10.2,954,5336,6290,6952
+2012-07-11,2012,7,Jul,Summer,3,Wed,Working day,Clear,25.7,63.0,10.2,975,6289,7264,7089
+2012-07-12,2012,7,Jul,Summer,4,Thu,Working day,Clear,25.6,53.0,9.8,1032,6414,7446,7220
+2012-07-13,2012,7,Jul,Summer,5,Fri,Working day,Mist/Cloudy,26.4,49.0,5.4,1511,5988,7499,7163
+2012-07-14,2012,7,Jul,Summer,6,Sat,Weekend,Mist/Cloudy,25.1,70.0,9.6,2355,4614,6969,6936
+2012-07-15,2012,7,Jul,Summer,0,Sun,Weekend,Clear,27.1,72.0,11.2,1920,4111,6031,6520
+2012-07-16,2012,7,Jul,Summer,1,Mon,Working day,Clear,27.9,64.0,11.0,1088,5742,6830,6887
+2012-07-17,2012,7,Jul,Summer,2,Tue,Working day,Clear,30.5,51.0,7.7,921,5865,6786,5749
+2012-07-18,2012,7,Jul,Summer,3,Wed,Working day,Clear,29.3,58.0,9.2,799,4914,5713,6506
+2012-07-19,2012,7,Jul,Summer,4,Thu,Working day,Clear,28.2,60.0,11.1,888,5703,6591,6608
+2012-07-20,2012,7,Jul,Summer,5,Fri,Working day,Mist/Cloudy,23.3,84.0,14.0,747,5123,5870,5024
+2012-07-21,2012,7,Jul,Summer,6,Sat,Weekend,Light rain/snow,20.0,87.0,14.3,1264,3195,4459,4585
+2012-07-22,2012,7,Jul,Summer,0,Sun,Weekend,Mist/Cloudy,23.4,76.0,6.3,2544,4866,7410,6179
+2012-07-23,2012,7,Jul,Summer,1,Mon,Working day,Clear,26.9,69.0,9.3,1135,5831,6966,6850
+2012-07-24,2012,7,Jul,Summer,2,Tue,Working day,Clear,27.3,66.0,14.2,1140,6452,7592,6750
+2012-07-25,2012,7,Jul,Summer,3,Wed,Working day,Clear,26.0,45.0,11.0,1383,6790,8173,7190
+2012-07-26,2012,7,Jul,Summer,4,Thu,Working day,Clear,28.5,60.0,19.1,1036,5825,6861,6365
+2012-07-27,2012,7,Jul,Summer,5,Fri,Working day,Clear,28.7,59.0,10.3,1259,5645,6904,6593
+2012-07-28,2012,7,Jul,Summer,6,Sat,Weekend,Clear,27.5,61.0,10.5,2234,4451,6685,7219
+2012-07-29,2012,7,Jul,Summer,0,Sun,Weekend,Clear,25.9,62.0,11.4,2153,4444,6597,7151
+2012-07-30,2012,7,Jul,Summer,1,Mon,Working day,Clear,26.3,67.0,10.3,1040,6065,7105,6939
+2012-07-31,2012,7,Jul,Summer,2,Tue,Working day,Clear,25.5,70.0,11.1,968,6248,7216,6951
+2012-08-01,2012,8,Aug,Summer,3,Wed,Working day,Clear,25.7,68.0,9.5,1074,6506,7580,6921
+2012-08-02,2012,8,Aug,Summer,4,Thu,Working day,Clear,27.4,66.0,8.7,983,6278,7261,6709
+2012-08-03,2012,8,Aug,Summer,5,Fri,Working day,Mist/Cloudy,28.0,64.0,14.5,1328,5847,7175,6154
+2012-08-04,2012,8,Aug,Summer,6,Sat,Weekend,Clear,29.3,61.0,17.2,2345,4479,6824,5924
+2012-08-05,2012,8,Aug,Summer,0,Sun,Weekend,Clear,28.2,65.0,19.5,1707,3757,5464,6621
+2012-08-06,2012,8,Aug,Summer,1,Mon,Working day,Mist/Cloudy,27.4,65.0,8.7,1233,5780,7013,6527
+2012-08-07,2012,8,Aug,Summer,2,Tue,Working day,Mist/Cloudy,26.6,70.0,7.8,1278,5995,7273,6721
+2012-08-08,2012,8,Aug,Summer,3,Wed,Working day,Mist/Cloudy,27.2,67.0,7.4,1263,6271,7534,6846
+2012-08-09,2012,8,Aug,Summer,4,Thu,Working day,Clear,27.5,62.0,10.5,1196,6090,7286,6747
+2012-08-10,2012,8,Aug,Summer,5,Fri,Working day,Mist/Cloudy,25.6,72.0,16.0,1065,4721,5786,6265
+2012-08-11,2012,8,Aug,Summer,6,Sat,Weekend,Mist/Cloudy,24.5,73.0,13.8,2247,4052,6299,6642
+2012-08-12,2012,8,Aug,Summer,0,Sun,Weekend,Clear,24.9,53.0,8.2,2182,4362,6544,7425
+2012-08-13,2012,8,Aug,Summer,1,Mon,Working day,Clear,25.9,55.0,9.1,1207,5676,6883,7144
+2012-08-14,2012,8,Aug,Summer,2,Tue,Working day,Clear,26.2,69.0,11.3,1128,5656,6784,6811
+2012-08-15,2012,8,Aug,Summer,3,Wed,Working day,Clear,25.2,62.0,11.4,1198,6149,7347,7163
+2012-08-16,2012,8,Aug,Summer,4,Thu,Working day,Clear,25.8,52.0,9.5,1338,6267,7605,7266
+2012-08-17,2012,8,Aug,Summer,5,Fri,Working day,Clear,26.0,57.0,15.5,1483,5665,7148,7245
+2012-08-18,2012,8,Aug,Summer,6,Sat,Weekend,Clear,23.9,60.0,11.9,2827,5038,7865,7223
+2012-08-19,2012,8,Aug,Summer,0,Sun,Weekend,Mist/Cloudy,21.9,71.0,5.8,1208,3341,4549,6830
+2012-08-20,2012,8,Aug,Summer,1,Mon,Working day,Mist/Cloudy,21.9,73.0,8.7,1026,5504,6530,6229
+2012-08-21,2012,8,Aug,Summer,2,Tue,Working day,Clear,22.5,67.0,4.9,1081,5925,7006,7332
+2012-08-22,2012,8,Aug,Summer,3,Wed,Working day,Clear,23.4,68.0,4.7,1094,6281,7375,7177
+2012-08-23,2012,8,Aug,Summer,4,Thu,Working day,Clear,24.7,64.0,5.7,1363,6402,7765,7183
+2012-08-24,2012,8,Aug,Summer,5,Fri,Working day,Mist/Cloudy,25.0,62.0,4.8,1325,6257,7582,7041
+2012-08-25,2012,8,Aug,Summer,6,Sat,Weekend,Mist/Cloudy,23.1,71.0,16.4,1829,4224,6053,6436
+2012-08-26,2012,8,Aug,Summer,0,Sun,Weekend,Mist/Cloudy,22.7,85.0,15.3,1483,3772,5255,4994
+2012-08-27,2012,8,Aug,Summer,1,Mon,Working day,Clear,25.1,73.0,8.6,989,5928,6917,6626
+2012-08-28,2012,8,Aug,Summer,2,Tue,Working day,Clear,26.2,62.0,12.8,935,6105,7040,7020
+2012-08-29,2012,8,Aug,Summer,3,Wed,Working day,Clear,24.2,55.0,7.5,1177,6520,7697,7190
+2012-08-30,2012,8,Aug,Summer,4,Thu,Working day,Clear,25.2,59.0,5.2,1172,6541,7713,7264
+2012-08-31,2012,8,Aug,Summer,5,Fri,Working day,Clear,27.9,59.0,11.3,1433,5917,7350,6767
+2012-09-01,2012,9,Sep,Summer,6,Sat,Weekend,Mist/Cloudy,27.4,64.0,7.6,2352,3788,6140,7053
+2012-09-02,2012,9,Sep,Summer,0,Sun,Weekend,Mist/Cloudy,24.7,82.0,4.3,2613,3197,5810,6329
+2012-09-03,2012,9,Sep,Summer,1,Mon,Holiday,Clear,25.3,79.0,10.1,1965,4069,6034,5812
+2012-09-04,2012,9,Sep,Summer,2,Tue,Working day,Clear,26.1,76.0,15.8,867,5997,6864,6357
+2012-09-05,2012,9,Sep,Summer,3,Wed,Working day,Clear,26.6,74.0,12.6,832,6280,7112,6557
+2012-09-06,2012,9,Sep,Summer,4,Thu,Working day,Mist/Cloudy,24.7,81.0,9.5,611,5592,6203,5856
+2012-09-07,2012,9,Sep,Summer,5,Fri,Working day,Clear,25.1,74.0,11.5,1045,6459,7504,6727
+2012-09-08,2012,9,Sep,Summer,6,Sat,Weekend,Mist/Cloudy,23.0,80.0,18.8,1557,4419,5976,5651
+2012-09-09,2012,9,Sep,Summer,0,Sun,Weekend,Clear,20.7,55.0,15.0,2570,5657,8227,7454
+2012-09-10,2012,9,Sep,Summer,1,Mon,Working day,Clear,19.4,50.0,17.3,1118,6407,7525,7194
+2012-09-11,2012,9,Sep,Summer,2,Tue,Working day,Clear,19.1,52.0,6.2,1070,6697,7767,7505
+2012-09-12,2012,9,Sep,Summer,3,Wed,Working day,Clear,20.2,58.0,8.8,1050,6820,7870,7531
+2012-09-13,2012,9,Sep,Summer,4,Thu,Working day,Clear,20.8,64.0,5.5,1054,6750,7804,7574
+2012-09-14,2012,9,Sep,Summer,5,Fri,Working day,Clear,21.8,67.0,7.0,1379,6630,8009,7393
+2012-09-15,2012,9,Sep,Summer,6,Sat,Weekend,Clear,20.6,50.0,16.6,3160,5554,8714,7917
+2012-09-16,2012,9,Sep,Summer,0,Sun,Weekend,Clear,19.3,57.0,6.0,2166,5167,7333,7289
+2012-09-17,2012,9,Sep,Summer,1,Mon,Working day,Mist/Cloudy,19.3,73.0,10.2,1022,5847,6869,6430
+2012-09-18,2012,9,Sep,Summer,2,Tue,Working day,Mist/Cloudy,21.3,87.0,24.0,371,3702,4073,3271
+2012-09-19,2012,9,Sep,Summer,3,Wed,Working day,Clear,18.0,54.0,14.4,788,6803,7591,7494
+2012-09-20,2012,9,Sep,Summer,4,Thu,Working day,Clear,17.7,62.0,7.9,939,6781,7720,7301
+2012-09-21,2012,9,Sep,Summer,5,Fri,Working day,Clear,20.2,67.0,10.3,1250,6917,8167,7554
+2012-09-22,2012,9,Sep,Summer,6,Sat,Weekend,Clear,22.6,65.0,19.0,2512,5883,8395,7411
+2012-09-23,2012,9,Sep,Fall,0,Sun,Weekend,Clear,16.9,47.0,15.0,2454,5453,7907,7734
+2012-09-24,2012,9,Sep,Fall,1,Mon,Working day,Clear,16.2,49.0,9.5,1001,6435,7436,7691
+2012-09-25,2012,9,Sep,Fall,2,Tue,Working day,Clear,17.8,57.0,15.8,845,6693,7538,7827
+2012-09-26,2012,9,Sep,Fall,3,Wed,Working day,Clear,21.8,63.0,16.4,787,6946,7733,7561
+2012-09-27,2012,9,Sep,Fall,4,Thu,Working day,Mist/Cloudy,22.6,69.0,9.0,751,6642,7393,7261
+2012-09-28,2012,9,Sep,Fall,5,Fri,Working day,Mist/Cloudy,21.1,69.0,11.0,1045,6370,7415,7267
+2012-09-29,2012,9,Sep,Fall,6,Sat,Weekend,Clear,17.5,54.0,15.2,2589,5966,8555,7876
+2012-09-30,2012,9,Sep,Fall,0,Sun,Weekend,Clear,16.8,58.0,9.0,2015,4874,6889,7531
+2012-10-01,2012,10,Oct,Fall,1,Mon,Working day,Mist/Cloudy,16.5,65.0,6.1,763,6015,6778,7253
+2012-10-02,2012,10,Oct,Fall,2,Tue,Working day,Light rain/snow,19.8,87.0,7.0,315,4324,4639,4902
+2012-10-03,2012,10,Oct,Fall,3,Wed,Working day,Mist/Cloudy,22.9,79.0,4.5,728,6844,7572,6352
+2012-10-04,2012,10,Oct,Fall,4,Thu,Working day,Mist/Cloudy,22.9,72.0,7.9,891,6437,7328,7345
+2012-10-05,2012,10,Oct,Fall,5,Fri,Working day,Clear,20.9,63.0,7.1,1516,6640,8156,7744
+2012-10-06,2012,10,Oct,Fall,6,Sat,Weekend,Clear,18.0,66.0,18.0,3031,4934,7965,7350
+2012-10-07,2012,10,Oct,Fall,0,Sun,Weekend,Mist/Cloudy,11.5,71.0,9.5,781,2729,3510,5829
+2012-10-08,2012,10,Oct,Fall,1,Mon,Holiday,Mist/Cloudy,10.0,71.0,12.7,874,4604,5478,4110
+2012-10-09,2012,10,Oct,Fall,2,Tue,Working day,Mist/Cloudy,13.0,76.0,12.8,601,5791,6392,5676
+2012-10-10,2012,10,Oct,Fall,3,Wed,Working day,Clear,16.2,63.0,12.6,780,6911,7691,7247
+2012-10-11,2012,10,Oct,Fall,4,Thu,Working day,Clear,12.4,46.0,12.2,834,6736,7570,6519
+2012-10-12,2012,10,Oct,Fall,5,Fri,Working day,Clear,12.6,54.0,15.8,1060,6222,7282,7068
+2012-10-13,2012,10,Oct,Fall,6,Sat,Weekend,Clear,10.5,49.0,9.8,2252,4857,7109,5979
+2012-10-14,2012,10,Oct,Fall,0,Sun,Weekend,Clear,16.5,64.0,18.7,2080,4559,6639,7144
+2012-10-15,2012,10,Oct,Fall,1,Mon,Working day,Mist/Cloudy,18.4,71.0,19.8,760,5115,5875,6320
+2012-10-16,2012,10,Oct,Fall,2,Tue,Working day,Clear,14.0,56.0,12.2,922,6612,7534,6899
+2012-10-17,2012,10,Oct,Fall,3,Wed,Working day,Clear,13.4,69.0,6.8,979,6482,7461,6581
+2012-10-18,2012,10,Oct,Fall,4,Thu,Working day,Mist/Cloudy,16.6,73.0,15.9,1008,6501,7509,6241
+2012-10-19,2012,10,Oct,Fall,5,Fri,Working day,Mist/Cloudy,18.5,82.0,9.0,753,4671,5424,6379
+2012-10-20,2012,10,Oct,Fall,6,Sat,Weekend,Clear,14.8,57.0,7.9,2806,5284,8090,7414
+2012-10-21,2012,10,Oct,Fall,0,Sun,Weekend,Clear,13.8,51.0,11.1,2132,4692,6824,7115
+2012-10-22,2012,10,Oct,Fall,1,Mon,Working day,Clear,14.9,57.0,5.5,830,6228,7058,7165
+2012-10-23,2012,10,Oct,Fall,2,Tue,Working day,Clear,17.6,64.0,6.3,841,6625,7466,7625
+2012-10-24,2012,10,Oct,Fall,3,Wed,Working day,Clear,19.6,64.0,4.9,795,6898,7693,7875
+2012-10-25,2012,10,Oct,Fall,4,Thu,Working day,Mist/Cloudy,17.8,80.0,8.3,875,6484,7359,6531
+2012-10-26,2012,10,Oct,Fall,5,Fri,Working day,Mist/Cloudy,17.7,81.0,8.9,1182,6262,7444,6037
+2012-10-27,2012,10,Oct,Fall,6,Sat,Weekend,Mist/Cloudy,16.9,72.0,15.8,2643,5209,7852,6519
+2012-10-28,2012,10,Oct,Fall,0,Sun,Weekend,Mist/Cloudy,14.4,69.0,26.7,998,3461,4459,5198
+2012-10-29,2012,10,Oct,Fall,1,Mon,Working day,Light rain/snow,12.7,88.0,24.0,2,20,22,3450
+2012-10-30,2012,10,Oct,Fall,2,Tue,Working day,Mist/Cloudy,7.0,83.0,14.3,87,1009,1096,4448
+2012-10-31,2012,10,Oct,Fall,3,Wed,Working day,Mist/Cloudy,8.8,67.0,11.2,419,5147,5566,5562
+2012-11-01,2012,11,Nov,Fall,4,Thu,Working day,Mist/Cloudy,9.2,58.0,10.5,466,5520,5986,5019
+2012-11-02,2012,11,Nov,Fall,5,Fri,Working day,Clear,8.7,52.0,17.8,618,5229,5847,5531
+2012-11-03,2012,11,Nov,Fall,6,Sat,Weekend,Mist/Cloudy,8.1,49.0,18.1,1029,4109,5138,5029
+2012-11-04,2012,11,Nov,Fall,0,Sun,Weekend,Clear,7.3,53.0,12.0,1201,3906,5107,4989
+2012-11-05,2012,11,Nov,Fall,1,Mon,Working day,Clear,7.0,49.0,15.8,378,4881,5259,5306
+2012-11-06,2012,11,Nov,Fall,2,Tue,Working day,Clear,5.2,57.0,11.6,466,5220,5686,4699
+2012-11-07,2012,11,Nov,Fall,3,Wed,Working day,Mist/Cloudy,5.9,55.0,20.4,326,4709,5035,4953
+2012-11-08,2012,11,Nov,Fall,4,Thu,Working day,Clear,8.6,33.0,23.3,340,4975,5315,4714
+2012-11-09,2012,11,Nov,Fall,5,Fri,Working day,Clear,9.0,54.0,14.4,709,5283,5992,5555
+2012-11-10,2012,11,Nov,Fall,6,Sat,Weekend,Clear,10.3,65.0,3.9,2090,4446,6536,5975
+2012-11-11,2012,11,Nov,Fall,0,Sun,Weekend,Clear,11.8,66.0,8.5,2290,4562,6852,5661
+2012-11-12,2012,11,Nov,Fall,1,Mon,Holiday,Clear,14.8,74.0,11.6,1097,5172,6269,5565
+2012-11-13,2012,11,Nov,Fall,2,Tue,Working day,Mist/Cloudy,8.1,66.0,22.9,327,3767,4094,4215
+2012-11-14,2012,11,Nov,Fall,3,Wed,Working day,Clear,5.6,55.0,13.4,373,5122,5495,4973
+2012-11-15,2012,11,Nov,Fall,4,Thu,Working day,Mist/Cloudy,7.1,62.0,10.3,320,5125,5445,4864
+2012-11-16,2012,11,Nov,Fall,5,Fri,Working day,Clear,8.2,52.0,11.5,484,5214,5698,5376
+2012-11-17,2012,11,Nov,Fall,6,Sat,Weekend,Clear,7.3,55.0,12.0,1313,4316,5629,5236
+2012-11-18,2012,11,Nov,Fall,0,Sun,Weekend,Clear,8.1,69.0,15.3,922,3747,4669,4775
+2012-11-19,2012,11,Nov,Fall,1,Mon,Working day,Mist/Cloudy,9.9,62.0,15.7,449,5050,5499,5152
+2012-11-20,2012,11,Nov,Fall,2,Tue,Working day,Mist/Cloudy,9.6,68.0,5.5,534,5100,5634,5139
+2012-11-21,2012,11,Nov,Fall,3,Wed,Working day,Clear,8.6,61.0,6.9,615,4531,5146,5570
+2012-11-22,2012,11,Nov,Fall,4,Thu,Holiday,Clear,8.0,58.0,3.5,955,1470,2425,4961
+2012-11-23,2012,11,Nov,Fall,5,Fri,Working day,Clear,9.3,57.0,9.9,1603,2307,3910,5638
+2012-11-24,2012,11,Nov,Fall,6,Sat,Weekend,Clear,5.1,40.0,25.3,532,1745,2277,4301
+2012-11-25,2012,11,Nov,Fall,0,Sun,Weekend,Clear,3.6,47.0,10.1,309,2115,2424,4052
+2012-11-26,2012,11,Nov,Fall,1,Mon,Working day,Clear,6.7,54.0,3.1,337,4750,5087,4863
+2012-11-27,2012,11,Nov,Fall,2,Tue,Working day,Mist/Cloudy,5.7,79.0,15.9,123,3836,3959,3789
+2012-11-28,2012,11,Nov,Fall,3,Wed,Working day,Clear,5.9,51.0,14.1,198,5062,5260,5185
+2012-11-29,2012,11,Nov,Fall,4,Thu,Working day,Clear,5.2,56.0,7.7,243,5080,5323,5084
+2012-11-30,2012,11,Nov,Fall,5,Fri,Working day,Clear,6.0,65.0,3.9,362,5306,5668,5248
+2012-12-01,2012,12,Dec,Fall,6,Sat,Weekend,Mist/Cloudy,6.0,81.0,4.0,951,4240,5191,4084
+2012-12-02,2012,12,Dec,Fall,0,Sun,Weekend,Mist/Cloudy,8.3,82.0,8.3,892,3757,4649,4035
+2012-12-03,2012,12,Dec,Fall,1,Mon,Working day,Clear,13.3,77.0,5.5,555,5679,6234,5944
+2012-12-04,2012,12,Dec,Fall,2,Tue,Working day,Clear,14.4,73.0,11.7,551,6055,6606,6517
+2012-12-05,2012,12,Dec,Fall,3,Wed,Working day,Clear,12.6,48.0,21.7,331,5398,5729,6304
+2012-12-06,2012,12,Dec,Fall,4,Thu,Working day,Clear,4.0,51.0,11.7,340,5035,5375,4417
+2012-12-07,2012,12,Dec,Fall,5,Fri,Working day,Mist/Cloudy,7.1,76.0,8.8,349,4659,5008,4708
+2012-12-08,2012,12,Dec,Fall,6,Sat,Weekend,Mist/Cloudy,9.9,91.0,6.8,1153,4429,5582,4368
+2012-12-09,2012,12,Dec,Fall,0,Sun,Weekend,Mist/Cloudy,10.1,91.0,10.6,441,2787,3228,4521
+2012-12-10,2012,12,Dec,Fall,1,Mon,Working day,Mist/Cloudy,12.5,92.0,12.8,329,4841,5170,4053
+2012-12-11,2012,12,Dec,Fall,2,Tue,Working day,Mist/Cloudy,8.6,60.0,19.8,282,5219,5501,4800
+2012-12-12,2012,12,Dec,Fall,3,Wed,Working day,Mist/Cloudy,6.0,54.0,10.9,310,5009,5319,4943
+2012-12-13,2012,12,Dec,Fall,4,Thu,Working day,Clear,5.9,49.0,11.7,425,5107,5532,5243
+2012-12-14,2012,12,Dec,Fall,5,Fri,Working day,Clear,5.2,64.0,8.8,429,5182,5611,5165
+2012-12-15,2012,12,Dec,Fall,6,Sat,Weekend,Clear,7.2,65.0,7.1,767,4280,5047,5438
+2012-12-16,2012,12,Dec,Fall,0,Sun,Weekend,Mist/Cloudy,9.0,84.0,6.7,538,3248,3786,4460
+2012-12-17,2012,12,Dec,Fall,1,Mon,Working day,Mist/Cloudy,10.5,91.0,6.6,212,4373,4585,4745
+2012-12-18,2012,12,Dec,Fall,2,Tue,Working day,Clear,11.3,67.0,14.8,433,5124,5557,5336
+2012-12-19,2012,12,Dec,Fall,3,Wed,Working day,Clear,7.6,63.0,12.3,333,4934,5267,5178
+2012-12-20,2012,12,Dec,Fall,4,Thu,Working day,Mist/Cloudy,7.5,67.0,8.9,314,3814,4128,5155
+2012-12-21,2012,12,Dec,Winter,5,Fri,Working day,Mist/Cloudy,7.4,56.0,25.1,221,3402,3623,3162
+2012-12-22,2012,12,Dec,Winter,6,Sat,Weekend,Clear,4.5,44.0,27.3,205,1544,1749,2091
+2012-12-23,2012,12,Dec,Winter,0,Sun,Weekend,Clear,3.6,52.0,8.9,408,1379,1787,2402
+2012-12-24,2012,12,Dec,Winter,1,Mon,Working day,Mist/Cloudy,2.9,79.0,5.2,174,746,920,2250
+2012-12-25,2012,12,Dec,Winter,2,Tue,Holiday,Mist/Cloudy,5.7,73.0,11.3,440,573,1013,2717
+2012-12-26,2012,12,Dec,Winter,3,Wed,Working day,Light rain/snow,3.4,82.0,21.2,9,432,441,1871
+2012-12-27,2012,12,Dec,Winter,4,Thu,Working day,Mist/Cloudy,3.9,65.0,23.5,247,1867,2114,2283
+2012-12-28,2012,12,Dec,Winter,5,Fri,Working day,Mist/Cloudy,3.9,59.0,10.4,644,2451,3095,2938
+2012-12-29,2012,12,Dec,Winter,6,Sat,Weekend,Mist/Cloudy,3.9,75.0,8.3,159,1182,1341,2473
+2012-12-30,2012,12,Dec,Winter,0,Sun,Weekend,Clear,4.0,48.0,23.5,364,1432,1796,1931
+2012-12-31,2012,12,Dec,Winter,1,Mon,Working day,Mist/Cloudy,2.1,58.0,10.4,439,2290,2729,2744
