@@ -23,7 +23,15 @@ Understand what drives bike rental demand (weather, season, time of day, working
 
 ## Tech Stack
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook
+## Power BI Dashboard
+![Dashboard Overview](dashboard-page1.png)
+![Detailed Analysis](dashboard-page2.png)
 
+### Key Insights
+- Demand peaks at 8 AM and 5-6 PM on working days (commuter pattern)
+- About 81% of rentals come from registered riders and 19% from casual riders
+- Summer and Fall have the highest demand, and light rain or snow the lowest
+- Forecast model MAE is 474 rentals per day
 ## How to Run
 1. Clone the repo
 2. Install dependencies: `pip install pandas numpy matplotlib seaborn scikit-learn`
