@@ -28,3 +28,5 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook
 1. Clone the repo
 2. Install dependencies: `pip install pandas numpy matplotlib seaborn scikit-learn`
 3. Open `PRCP-1018-BikeRental.ipynb` in Jupyter and run all cells
+## Dashboard
+Live dashboard: https://gbhanu18.github.io/bike-rental-dashboard/
